@@ -1,6 +1,6 @@
 ## Week 1: 
 
-> [Lectures]()
+> [Lectures](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9001)
 >
 > Labs
 >
