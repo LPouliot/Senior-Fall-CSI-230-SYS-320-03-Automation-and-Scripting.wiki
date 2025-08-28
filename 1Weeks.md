@@ -1,8 +1,8 @@
 ## Week 1: 
 
-> [Notes]()
+> [Lectures]()
 >
-> Lectures 
+> Labs
 >
 > Activities
 
