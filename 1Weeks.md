@@ -1,5 +1,10 @@
 ## Week 1: 
 
+> [Notes]()
+>
+> Lectures 
+>
+> Activities
 
 ***
 ## Week 2: 
