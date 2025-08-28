@@ -62,6 +62,43 @@ Going to the base directory and out of week1 to make a commit and push
 
 "git push" will prompt you for authentication:
 
+<img width="424" height="426" alt="image" src="https://github.com/user-attachments/assets/eb8947d5-8204-4376-a83e-92dfab563c52" />
+
+Leave this prompt window as it is. In another browser (like the browser you initially accessed in Step 7)
+
+Settings ->Developer Settings -> Tokens (classic) -> Generate a personal access token
+
+## I did not do this, instead I just signed in normally using a code (however, I will leave the token instructions here)
+
+<img width="812" height="325" alt="image" src="https://github.com/user-attachments/assets/9464ce6d-9126-4006-8dd3-dd5c9f2f7cb7" />
+
+<img width="975" height="229" alt="image" src="https://github.com/user-attachments/assets/f18caabc-22c0-4317-91c4-5e27a853a829" />
+
+You can optionally add the note and set the expiration date as you choose.
+
+<img width="563" height="300" alt="image" src="https://github.com/user-attachments/assets/53579822-3e82-4da7-91e5-1b0197d2b0ad" />
+
+Here is my selection of scopes (anything less might give you trouble):
+
+<img width="825" height="868" alt="image" src="https://github.com/user-attachments/assets/d0a913c8-3dc2-496c-9093-0f488929bc8b" />
+
+Generate Token and copy it to the "Connect to GitHub" Sign in window. Then Sign in.
+
+<img width="866" height="580" alt="image" src="https://github.com/user-attachments/assets/43b1a985-7ba2-4e3d-bb15-7a4b6de3ceef" />
+
+Push should work now:
+
+<img width="880" height="267" alt="image" src="https://github.com/user-attachments/assets/1521eed6-1bb8-4ddf-aa51-b7c4b8a63f00" />
+
+***
+
+## Deliverable-1: Screenshot of the file under week1 in GitHub (Browser). Similar to this:
+
+<img width="1027" height="381" alt="image" src="https://github.com/user-attachments/assets/e5bd6c54-6d64-4b7f-a325-0356d3b24f1d" />
+
+
+
+
 
 
 
