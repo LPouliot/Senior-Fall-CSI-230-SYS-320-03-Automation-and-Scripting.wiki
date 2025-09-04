@@ -91,28 +91,55 @@ for ($j=0; $j -le $Length; $j++){
 } 
 ```
 
-<img width="1275" height="600" alt="image" src="https://github.com/user-attachments/assets/46027957-0a9d-4060-bd10-0973cc9d2f4b" />
+<img width="935" height="316" alt="image" src="https://github.com/user-attachments/assets/7cb15f17-a575-46a1-adfd-d4125d7aeb44" />
 
 
+### `Create a folder called "outfolder" if it does not already exist`
+
+```
+#create Folder if it doesn't exist 
+
+$folderpath="$PSScriptRoot\outfolder"
+if(Test-Path $folderpath){
+   Write-Host "Folder Already Exists"
+}
+else{
+    New-Item -ItemType Directory -Path $folderpath
+}
+```
+
+<img width="931" height="477" alt="image" src="https://github.com/user-attachments/assets/40c01c0e-66ac-41eb-8561-8dbbd20cb18f" />
+
+### `List all the files in your working directory (or any other directory that has .ps1 files) that has the extension ".ps1" and save the results to out.csv file in "outfolder" directory`
 
 
+```
+cd $PSScriptRoot
+
+$files=Get-ChildItem
+
+$folderpath = "$PSScriptRoot/outfolder/"
+$filepath = Join-Path $folderpath "out.csv"
+
+#List all the files that has the extension ".psq"
+#Save the results to out.csv file
+
+$files | Where-Object { $_.Extension -eq ".ps1" } | `
+Export-Csv -Path $filepath 
+```
+
+<img width="940" height="467" alt="image" src="https://github.com/user-attachments/assets/b37682b6-ae72-4cc4-9344-40612a2ed80f" />
 
 
+### `Without changing the directory (do your operations recursively without getting into the child directory), find every .csv file and change their extensions to .log. Then recursively display all the files`
 
+```
+$files=Get-ChildItem -Recurse -File
+$files | Rename-Item -NewName { $_.Name -replace `.csv`, `.log` }
+Get-ChildItem -Recurse -File
+```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="936" height="516" alt="image" src="https://github.com/user-attachments/assets/900f2167-fdd8-40d2-809d-5a71aa956b4d" />
 
 
 
