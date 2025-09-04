@@ -57,6 +57,20 @@ Where-Object { $_.InterfaceAlias -ilike "Ethernet*" }).ServerAddress[0]
 
 ## Part-2 Directory Listings
 
+### `List all the files in your working directory (or any other directory that has .ps1 files) that has the extension ".ps1"`
+
+```
+cd $PSScriptRoot
+
+$files=()
+for ($j=0; $j -le $files. ; $j++){
+    if ($files[$j].  -ilike "*ps1"){
+        Write-Host $files[$j].
+    }
+} 
+```
+
+
 
 
 
