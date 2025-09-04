@@ -10,3 +10,25 @@
 
 ## `Get IPv4 Address from Ethernet Interface`
 
+```
+(Get-NetIPAddress -AddressFamily  IPV4 | -Where-Object { ($_.InterfaceAlias -ilike "Ethernet 0") } ).IPAddress
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
