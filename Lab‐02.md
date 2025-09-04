@@ -57,15 +57,26 @@ Where-Object { $_.InterfaceAlias -ilike "Ethernet*" }).ServerAddress[0]
 
 ## Part-2 Directory Listings
 
+## `RemoteSigned Execution Policy`
+
+(This is here since there may be problems with the computer wanting a digital signature to use scripts.) 
+
+Command so the computer doesn't require a digital signature on scripts that are written on the local computer
+
+```
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
+```
+
+
 ### `List all the files in your working directory (or any other directory that has .ps1 files) that has the extension ".ps1"`
 
 ```
 cd $PSScriptRoot
 
-$files=()
-for ($j=0; $j -le $files. ; $j++){
-    if ($files[$j].  -ilike "*ps1"){
-        Write-Host $files[$j].
+$files=(Get-ChildItem)
+for ($j=0; $j -le $Length; $j++){
+    if ($files[$j].Exists -ilike "*ps1"){
+        Write-Host $files[$j].Exists
     }
 } 
 ```
