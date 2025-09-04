@@ -67,19 +67,35 @@ Command so the computer doesn't require a digital signature on scripts that are 
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
 ```
 
+## `Adding the scripts`
+
+The scripts must be added to github
+
+Within File Explorer
+* This PC > Users > Champuser > Senoior-Fall-CSI... 
+
 
 ### `List all the files in your working directory (or any other directory that has .ps1 files) that has the extension ".ps1"`
+
+(This works, but for some reason it doesn't go to the correct file directory) 
 
 ```
 cd $PSScriptRoot
 
 $files=(Get-ChildItem)
 for ($j=0; $j -le $Length; $j++){
-    if ($files[$j].Exists -ilike "*ps1"){
-        Write-Host $files[$j].Exists
+
+    if ($files[$j].Name -ilike "*ps1"){
+        Write-Host $files[$j].Name
     }
 } 
 ```
+
+<img width="1275" height="600" alt="image" src="https://github.com/user-attachments/assets/46027957-0a9d-4060-bd10-0973cc9d2f4b" />
+
+
+
+
 
 
 
