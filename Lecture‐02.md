@@ -1,6 +1,6 @@
 # PowerShell Cmdlets and Members
 
-# PowerShell cmdlets
+## PowerShell cmdlets
 
 `Cmdlets` are native PowerShell commands, not stand-alone executables. Cmdlets perform an action and typically `return` a Microsoft .NET `object`
 
