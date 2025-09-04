@@ -117,9 +117,13 @@ Help command lets you get information:
 
 this will give you a list of items on "help" that contains the word "service"
 
+<img width="1235" height="852" alt="image" src="https://github.com/user-attachments/assets/bc262a0a-9a9f-442e-8474-2f49d84fbafc" />
+
+<img width="1538" height="848" alt="image" src="https://github.com/user-attachments/assets/474db4d5-220e-41c5-8502-98206bed4091" />
 
 ## Turnication
 
+<img width="1625" height="656" alt="image" src="https://github.com/user-attachments/assets/5dc6d7a9-9887-4ae7-987f-cb93214f8228" />
 
 
 
