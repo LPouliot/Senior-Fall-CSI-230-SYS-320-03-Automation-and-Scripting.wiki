@@ -17,7 +17,11 @@ Get-Service
 
 ### `When to use Dash`
 
+Dash is used for options 
+* Ex: -AddressFamily
 
+No dash for command lists (except for the middle) 
+* (Ex: Get-NetIPAddress)
 
 ## PowerShell cmdlet Properties
 
