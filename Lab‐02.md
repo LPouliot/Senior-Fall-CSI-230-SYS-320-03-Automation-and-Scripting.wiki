@@ -11,7 +11,62 @@
 ## `Get IPv4 Address from Ethernet Interface`
 
 ```
-(Get-NetIPAddress -AddressFamily  IPV4 | -Where-Object { ($_.InterfaceAlias -ilike "Ethernet 0") } ).IPAddress
+(Get-NetIPAddress -AddressFamily  IPV4 | -Where-Object {$_.InterfaceAlias -ilike "Ethernet"} ).IPAddress
+```
+
+<img width="1624" height="59" alt="image" src="https://github.com/user-attachments/assets/8be27bf6-a692-4524-a167-e53b5b44af5a" />
+
+
+## `Get IPv4 PrefixLength from Ethernet Interface`
+
+```
+(Get-NetIPAddress -AddressFamily  IPV4 | -Where-Object {$_.InterfaceAlias -ilike "Ethernet"} ).PrexixLength
+```
+
+<img width="1648" height="68" alt="image" src="https://github.com/user-attachments/assets/3d457d71-0000-4312-9415-5c03128fa9d1" />
+
+##  `Show me what classes (List) there is of Win32 library that starts with net | Sort alphabetically`
+
+```
+Get-WmiObject -list | Where-Object { $_.Name -ilike "Win32_Net*" } | Sort-Object 
+```
+
+<img width="1356" height="357" alt="image" src="https://github.com/user-attachments/assets/f11b06d7-989a-4f24-9303-320341eca01b" />
+
+
+## `Get DHCP Server IP | Hide the table headers`
+
+```
+Get-CimInstance Win32_NetworkAdapterConfiguration -Filter "DHCPEnabled=$true" | Select DHCPServer | Format-Table -HideTableHeaders
+```
+
+<img width="1741" height="138" alt="image" src="https://github.com/user-attachments/assets/4a91484e-cb4f-4dc1-8266-e4daedc7a732" />
+
+
+## `Get DNS Server IPs for Ethernet interface and only display the first one`
+
+```
+(Get-DnsClientServerAddress -AddressFamily IPV4 | `
+Where-Object { $_.InterfaceAlias -ilike "Ethernet*" }).ServerAddress[0]
+```
+
+<img width="959" height="75" alt="image" src="https://github.com/user-attachments/assets/ac9401ff-ba84-4b4b-94f6-072e4a8e03c9" />
+
+
+*** 
+
+## Part-2 Directory Listings
+
+
+
+
+
+
+
+
+
+
+
 
 
 
