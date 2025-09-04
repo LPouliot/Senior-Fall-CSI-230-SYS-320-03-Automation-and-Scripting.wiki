@@ -15,6 +15,10 @@ Get-Service
 ...
 ```
 
+### `When to use Dash`
+
+
+
 ## PowerShell cmdlet Properties
 
 Properties are members of the class that contain data. Different types of objects have different properties.
