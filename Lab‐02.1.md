@@ -18,11 +18,33 @@ Get-Process | Where-Object { $_.Name -ilike "C*" }
 
 ### Write a PowerShell script that lists every process for which the path does not include the string "system32"
 
+```
+Get-Process | Where-Object {(!)$_.Name -notlike "system32*" }
+```
+
+<img width="1571" height="1067" alt="image" src="https://github.com/user-attachments/assets/12b4bb26-9c34-4d1f-8df6-06857cf07c9e" />
+
+<img width="852" height="918" alt="image" src="https://github.com/user-attachments/assets/9dc84a26-9cea-41dc-9ecd-a811558d363f" />
+
+<img width="1499" height="323" alt="image" src="https://github.com/user-attachments/assets/1f60909d-db0f-4d04-8c5e-ad3f318c0af3" />
 
 
 ### Write a PowerShell script that lists every stopped service, orders it alphabetically, and saves it to a csv file
 
+```
+$folderpath = "C:\Users\champuser\Downloads"
+$filepath = Join-Path $folderpath "Q3Output.csv"
+$files = Get-Service
 
+$files | Where-Object {$_.Status -eq "Stopped" } | sort-object | `
+Export-Csv -Path $filepath 
+```
+
+<img width="1599" height="348" alt="image" src="https://github.com/user-attachments/assets/9642cc9e-c868-40f8-b137-f6a27b156c13" />
+
+<img width="542" height="358" alt="image" src="https://github.com/user-attachments/assets/3fd1200e-7ba8-4981-a99f-53e84d2d1151" />
+
+(was moved from downloads to my weeks folder)
 
 ### Write a PowerShell script that 
 * If an instance of it is not running already, it starts Google Chrome web browser and directs it Champlain.edu
