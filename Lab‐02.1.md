@@ -9,6 +9,11 @@
 
 ### Write a PowerShell script that lists every process for which ProcessName starts with 'C'.
 
+```
+Get-Process | Where-Object { $_.Name -ilike "C*" }
+```
+
+<img width="1510" height="334" alt="image" src="https://github.com/user-attachments/assets/8ccfcbc2-3c44-4bdc-b0f7-efee22039f7d" />
 
 
 ### Write a PowerShell script that lists every process for which the path does not include the string "system32"
