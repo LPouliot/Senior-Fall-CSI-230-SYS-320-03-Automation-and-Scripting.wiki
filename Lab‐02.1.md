@@ -67,6 +67,11 @@ if (Get-Process chrome -ErrorAction SilentlyContinue {
 
 <img width="1097" height="367" alt="image" src="https://github.com/user-attachments/assets/2d9ea752-330b-4c7f-aa95-98b6fe1cbac9" />
 
+***
+
+Don't forget to push!
+
+<img width="751" height="617" alt="image" src="https://github.com/user-attachments/assets/04668594-0310-4341-b148-1c09af53e39e" />
 
 
 
