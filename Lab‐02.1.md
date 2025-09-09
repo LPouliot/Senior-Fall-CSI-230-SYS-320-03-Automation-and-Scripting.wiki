@@ -50,6 +50,16 @@ Export-Csv -Path $filepath
 * If an instance of it is not running already, it starts Google Chrome web browser and directs it Champlain.edu
 * If an instance is already running, stops it
 
+```
+if (Get-Process chrome -ErrorAction SilentlyContinue {
+    Write-Host "Chrome is currently on, shutting down..."
+    Stop-Process -Name chrome 
+} else {
+    Write-Host "Chrome is currently off, turning on.."
+    Write-Host "Moving to Champlain.edu"
+    Start-Process chrome "https://champlain.edu"
+}
+```
 
 
 
