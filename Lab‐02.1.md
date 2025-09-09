@@ -61,6 +61,11 @@ if (Get-Process chrome -ErrorAction SilentlyContinue {
 }
 ```
 
+<img width="1096" height="295" alt="image" src="https://github.com/user-attachments/assets/8fea236b-3539-4856-a902-2ddef76222c0" />
+
+<img width="436" height="231" alt="image" src="https://github.com/user-attachments/assets/2ab5ba21-95e9-4ee8-98b1-ac29a05e2150" />
+
+<img width="1097" height="367" alt="image" src="https://github.com/user-attachments/assets/2d9ea752-330b-4c7f-aa95-98b6fe1cbac9" />
 
 
 
