@@ -1,5 +1,4 @@
 # Ubuntu GIT Repository Connection
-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
 
 ## Gonna use already existing Repo for this class 
 
@@ -123,13 +122,18 @@ troublshooting:
 * whenever I did git-push, it would ask for a username and password, however- password always failed. 
 * To fix this, I had to create a special Personal Access Token on Git, and then use that as the password. 
 
+<img width="467" height="127" alt="image" src="https://github.com/user-attachments/assets/c38cc9f2-4ac1-434a-945c-ee7de84618bf" />
 
 
 # Deliverable-2: Screenshot of your file uploaded to GitHub (view through browser)
 
+<img width="572" height="232" alt="image" src="https://github.com/user-attachments/assets/1dc0b3ca-23f4-4c89-803f-9be3bc8631bf" />
+
+
 # Deliverable-3: Your GitHub URL for this course (It is for me to grade your scripts)
 
 
+# Take Snapshot!
 
 
 
