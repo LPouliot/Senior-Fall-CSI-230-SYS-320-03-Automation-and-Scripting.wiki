@@ -11,7 +11,8 @@ Take note of your SSH access text
 
 Start Ubuntu Terminal
 
-`(Would use super user but it was causing problems)`
+Troubleshooting:
+* `(Would use super user but it was causing problems)`
 
 ```
 ssh-keygen -t ed25519 -C "lily.pouliot@champlain.edu" 
@@ -79,6 +80,7 @@ apt-get install git
 ```
 
 Try to clone your repository:
+* Troubleshooting - do https:// instead of git@github.com 
 ```
 git clone https://github.com/[username]/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting.git
 ```
@@ -116,6 +118,12 @@ Push the changes:
 ```
 git push
 ```
+
+troublshooting: 
+* whenever I did git-push, it would ask for a username and password, however- password always failed. 
+* To fix this, I had to create a special Personal Access Token on Git, and then use that as the password. 
+
+
 
 # Deliverable-2: Screenshot of your file uploaded to GitHub (view through browser)
 
