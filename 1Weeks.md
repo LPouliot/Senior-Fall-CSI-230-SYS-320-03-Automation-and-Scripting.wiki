@@ -1,4 +1,4 @@
-## Week 1: 
+## Week 1: Introduction
 
 > [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9001)
 >
@@ -6,7 +6,7 @@
 
 
 ***
-## Week 2: 
+## Week 2: PowerShell Cmdlets and Members
 
 > [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9002)
 >
@@ -18,7 +18,7 @@
 
 
 ***
-## Week 3: 
+## Week 3: PowerShell Flow Control
 
 
 ***
