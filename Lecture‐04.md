@@ -80,6 +80,60 @@ a* doesn't match banana
 
 <img width="606" height="303" alt="image" src="https://github.com/user-attachments/assets/43fda8fe-7904-4876-a6f8-983f0c99b9d7" />
 
+<img width="572" height="339" alt="image" src="https://github.com/user-attachments/assets/69de2079-155e-498c-a8f9-61bff41e823f" />
+
+
+## Array Access
+
+<img width="897" height="211" alt="image" src="https://github.com/user-attachments/assets/09c2317a-195f-4482-a168-6e4feccef031" />
+
+<img width="617" height="332" alt="image" src="https://github.com/user-attachments/assets/fe9d6b31-37de-413a-bec1-3d93eafdd5b8" />
+
+<img width="495" height="274" alt="image" src="https://github.com/user-attachments/assets/81e5dd50-346f-416f-8ddc-440b8104418c" />
+
+<img width="453" height="322" alt="image" src="https://github.com/user-attachments/assets/a33a9db9-9b1e-4e41-be5b-12052e107896" />
+
+<img width="506" height="134" alt="image" src="https://github.com/user-attachments/assets/fb1e4cd3-0ac8-4914-b949-3c532b4a1036" />
+
+
+## Array Access and Update
+
+<img width="647" height="252" alt="image" src="https://github.com/user-attachments/assets/e528f6d7-17e8-418b-a67f-62dbe8ac958b" />
+
+
+## Array –join, -contains, -in
+
+<img width="810" height="346" alt="image" src="https://github.com/user-attachments/assets/a7c8263e-aade-4001-b34a-ea35a115afde" />
+
+
+## [pscustomobject]
+
+
+<img width="645" height="451" alt="image" src="https://github.com/user-attachments/assets/3c3c6cfe-dc38-4d11-8ff4-4685adc17fb7" />
+
+***
+
+# Part 3 Functions
+
+## Function Definition
+
+<img width="924" height="468" alt="image" src="https://github.com/user-attachments/assets/f44bc30b-f38d-43dc-ac11-3b916bef39dc" />
+
+
+## Function Call
+
+<img width="933" height="446" alt="image" src="https://github.com/user-attachments/assets/38ff7e39-b123-47db-be2a-bde3245ae0a9" />
+
+
+## Dot notation
+
+Helps call functions from other script files
+
+After dot notation, the functions in the other script files can be used in the current script file.
+
+<img width="614" height="137" alt="image" src="https://github.com/user-attachments/assets/ba116ee8-0c07-4887-ad97-f8327e418e21" />
+
+
 
 
 
