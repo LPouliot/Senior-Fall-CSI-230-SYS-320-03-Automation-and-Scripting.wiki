@@ -1,0 +1,47 @@
+# PowerShell Flow Control
+
+
+## Part 1 If/Else and Switches
+
+<img width="905" height="403" alt="image" src="https://github.com/user-attachments/assets/e43a4c36-2cd0-413f-a0f1-a9f60a0d27d7" />
+
+<img width="804" height="395" alt="image" src="https://github.com/user-attachments/assets/8c80ac3c-bf99-4511-b265-0c8440d118d4" />
+
+
+## PowerShell checking empty/null
+
+<img width="826" height="432" alt="image" src="https://github.com/user-attachments/assets/98d9fce1-cf6a-4390-b0c6-37645742bec0" />
+
+
+## String Comparisons with -like
+
+<img width="904" height="357" alt="image" src="https://github.com/user-attachments/assets/f602b6f4-7928-4fe7-81d0-0269d7f1fcd0" />
+
+
+## Wildcard Characters
+
+```
+* = Match zero or more characters
+```
+* a* matches aA, ag, and Apple
+* a* doesn't match banana
+
+```
+? = Match one character in that position
+```
+* ?n matches an, in, and on
+* ?n doesn't match ran
+
+```
+`* = Match any character as a literal (not a wildcard character)
+```
+* 12`*4 matches 12*4
+* 12`*4 doesn't match 1234
+
+
+
+
+
+
+
+
