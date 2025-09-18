@@ -41,9 +41,25 @@ a* doesn't match banana
 12`*4 doesn't match 1234
 ```
 
+```
+[ ] = Match a range of characters
+[a-l]ook matches book, cook, and look
+[a-l]ook doesn't match took
+```
 
+```
+[ ] = Match specific characters
+[bc]ook matches book and cook
+[bc]ook doesn't match hook
+```
 
+<img width="418" height="333" alt="image" src="https://github.com/user-attachments/assets/620bd744-0a8a-43cb-adbb-a504288289ef" />
 
+## Regex & -match
+
+-match checks if string contains regex:
+
+* 'book' -match 'oo’  => returns true
 
 
 
