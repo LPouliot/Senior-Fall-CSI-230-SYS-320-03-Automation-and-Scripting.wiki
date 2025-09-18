@@ -20,10 +20,14 @@
 ***
 ## Week 3: PowerShell Flow Control
 
+( No class ) 
 
 ***
-## Week 4: 
+## Week 4: PowerShell Flow Control
 
+> [Lecture](
+>
+> [Lab-1](
 
 ***
 ## Week 5: 
