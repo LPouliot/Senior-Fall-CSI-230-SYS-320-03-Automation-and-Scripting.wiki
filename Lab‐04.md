@@ -55,14 +55,48 @@ $loginoutsTable
 ## 3) (Research how to do this) Use System Security Principle SecurityIdentifier to translate the user id to username. Do this on the user property. The result should look like this:
 
 ```
+﻿# Get login and logoff records from Widndows Events and save to a variable
+# Get the last 14 days 
 
+$loginouts = Get-EventLog system -Source Microsoft-Windows-winlogon -After (Get-Date).AddDays(-14)
+
+$loginoutsTable = @() #Empty Array to fill customly
+for($i=0; $i -lt $loginouts.Count; $i++){
+
+# creating event property value 
+$event = ""
+if($loginouts[$i].InstanceId -eq "7001") {$event="Logon"}
+if($loginouts[$i].InstanceId -eq "7002") {$event="Logoff"}
+
+# Creating user Property valuTe 
+# $user = $loginouts[$i].ReplacementStrings[1]
+$user = New-Object System.Security.Principal.SecurityIdentifier($loginouts[$i].ReplacementStrings[1])
+$account = $user.Translate([System.Security.Principal.NTAccount])
+$username = $account.Value
+
+
+# Adding each new line (in form of a custom object) to our empty array
+$loginoutsTable += [pscustomobject]@{"Time" = $loginouts[$i].TimeGenerated; `
+                                       "Id" = $loginouts[$i].InstanceId; `
+                                    "Event" = $event; `
+                                     "User" = $username; 
+                                     }
+} #End of for loop
+
+$loginoutsTable
 ```
 
 <img width="1007" height="538" alt="image" src="https://github.com/user-attachments/assets/e548ce64-8f3a-4235-a61f-e88ca47d632a" />
 
+## 4) Turn your script into a function such that:
 
+A) it will take 1 input variable and return the table of results.
+B) The input is the number of days for which you will obtain the logs.
+C) Call your function with the parameter and print the results on the screen
 
+```
 
+```
 
 
 # Push all files at the end
