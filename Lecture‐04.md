@@ -61,6 +61,29 @@ a* doesn't match banana
 
 * 'book' -match 'oo’  => returns true
 
+<img width="659" height="321" alt="image" src="https://github.com/user-attachments/assets/e9cfdd76-a3fb-4e64-8096-afb89152cba0" />
+
+
+## -contains
+
+-contains checks if a value is in a collection
+
+***
+
+# Part 2 Arrays
+
+## Array Initialization and Count
+
+@ sign is used to define arrays and collections
+
+**Count** gives number of elements
+
+<img width="606" height="303" alt="image" src="https://github.com/user-attachments/assets/43fda8fe-7904-4876-a6f8-983f0c99b9d7" />
+
+
+
+
+
 
 
 
