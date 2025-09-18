@@ -54,7 +54,11 @@ $loginoutsTable
 
 ## 3) (Research how to do this) Use System Security Principle SecurityIdentifier to translate the user id to username. Do this on the user property. The result should look like this:
 
+```
 
+```
+
+<img width="1007" height="538" alt="image" src="https://github.com/user-attachments/assets/e548ce64-8f3a-4235-a61f-e88ca47d632a" />
 
 
 
