@@ -91,7 +91,9 @@ $loginoutsTable
 ## 4) Turn your script into a function such that:
 
 A) it will take 1 input variable and return the table of results.
+
 B) The input is the number of days for which you will obtain the logs.
+
 C) Call your function with the parameter and print the results on the screen
 
 ```
