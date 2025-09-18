@@ -36,7 +36,7 @@
 `* = Match any character as a literal (not a wildcard character)
 ```
 * 12`*4 matches 12`*`4
-* 12``*`4 doesn't match 1234
+* 12`*4 doesn't match 1234
 
 
 
