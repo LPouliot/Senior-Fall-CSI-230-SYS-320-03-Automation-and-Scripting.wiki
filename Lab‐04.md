@@ -143,6 +143,17 @@ WindowsLoginLogoffInfo
 <img width="782" height="575" alt="image" src="https://github.com/user-attachments/assets/f1b5a8df-383c-47b9-a525-2cd57233a195" />
 
 
+## 5) Create another function to obtain computer start and shut-down times. The returned object will have the same properties as your first function. Time, Id, Event, User
+
+Note: The EventId you can use for shut-downs is 6006. Find the EventId for start yourself. 
+* * The start is 6005 
+
+1. Time: TimeGenerated obtained originally from event logs
+2. Id: EventId (Not InstanceId) obtained originally from event logs
+3. Event: Assign a custom string value based on EventId
+4. User: You can use the constant value: "System" 
+
+
 
 
 # Push all files at the end
