@@ -99,6 +99,7 @@ C) Call your function with the parameter and print the results on the screen
 ```
 
 ```
+<img width="782" height="575" alt="image" src="https://github.com/user-attachments/assets/f1b5a8df-383c-47b9-a525-2cd57233a195" />
 
 
 # Push all files at the end
