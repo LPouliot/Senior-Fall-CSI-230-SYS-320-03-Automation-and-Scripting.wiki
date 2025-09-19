@@ -204,7 +204,17 @@ WindowsComputerStartShutdown
 P.S. In the example below, two different functions were used to obtain shut-downs and starts. You can use a single function or two functions based on your choice.
 
 ```
+﻿.(Join-Path $PSScriptRoot Combination.ps1)
 
+clear
+
+# Get Login and Logoffs from the last 15 days.
+$loginoutsTable = WindowsandComputers
+$loginoutsTable
+
+# Get Shutdowns and Start ups from the last 25 days.
+$StartStopTable = WindowsandComputers
+$StartStopTable
 ```
 
 <img width="713" height="467" alt="image" src="https://github.com/user-attachments/assets/5a5665ff-c627-47b5-95ef-594745fced41" />
