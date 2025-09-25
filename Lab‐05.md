@@ -46,11 +46,15 @@ Note: I suggest checking the option "File name extensions" on file explorer
 
 Add the following content:
 
+(Set it as text first by mistake- then changed it to html)
+
 <img width="334" height="284" alt="image" src="https://github.com/user-attachments/assets/3532805a-a671-499e-a75b-7c5d26f81440" />
 
 Add page1, page2, and page3 accordingly. Make sure you have a link back to main page.
 
 Example of page1:
+
+(Set it as text first by mistake- then changed it to html)
 
 <img width="326" height="263" alt="image" src="https://github.com/user-attachments/assets/33bb76c0-93a2-4038-ad5e-35ad27b1957e" />
 
@@ -61,10 +65,6 @@ Get your IP address with "ipconfig" from cmd or PowerShell
 <img width="364" height="141" alt="image" src="https://github.com/user-attachments/assets/a38242f4-fe26-48c3-a649-52a40027003f" />
 
 Access to your webpage through web browser. Make sure you visit every link and every page at least once (index.html, page1.html, page2.html. page3.html)
-
-Doing it by itself without the name of the file:
-
-<img width="515" height="303" alt="image" src="https://github.com/user-attachments/assets/447cfd53-4cea-416e-b45e-f616a039041a" />
 
 
 # Deliverable-1: Screenshot of access to your web page:
