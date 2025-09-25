@@ -69,11 +69,50 @@ Access to your webpage through web browser. Make sure you visit every link and e
 
 # Deliverable-1: Screenshot of access to your web page:
 
+<img width="293" height="128" alt="image" src="https://github.com/user-attachments/assets/5722d50f-d841-4365-b278-c9385e5e9476" />
+
+Create some not found logs by accessing to a page that does not exist (Do that at least 5 times)
+
+<img width="504" height="161" alt="image" src="https://github.com/user-attachments/assets/2d27c532-edf6-475d-8d93-f6b1c5ee06a0" />
+
+Ask a friend in the lab to access to your IP address (or use your ubuntu VM) to create 5 (minimum) 404s (not founds) from another IP address
 
 
+## Inspecting Apache Logs
 
+Start your Windows PowerShell ISE as Administrator
 
+Navigate to the apache logs folder of your XAMPP from blue part of your PowerShell ISE:
 
+<img width="322" height="60" alt="image" src="https://github.com/user-attachments/assets/4c226638-d087-447f-a906-cce6f50856c6" />
+
+## Deliverables 2-8: Screenshot of each item (with code and part of results my screenshots) with full code showing
+
+List all apache logs of XAMPP:
+
+```
+#List all of the apache logs of xammp
+
+Get-Content C:\xampp\apache\logs\access.log
+```
+
+<img width="921" height="399" alt="image" src="https://github.com/user-attachments/assets/b5833c7e-0bee-4abf-ab01-173eec58f8d4" />
+
+List only last 5 apache logs of XAMPP
+
+```
+#List all of the apache logs of xammp
+
+Get-Content C:\xampp\apache\logs\access.log -tail 5
+```
+
+<img width="543" height="183" alt="image" src="https://github.com/user-attachments/assets/fabcec16-c3b3-4e33-8511-4c8e82b8420c" />
+
+Display only logs that contain 404 (Not Found) or 400 (Bad Request)
+
+```
+
+```
 
 
 
