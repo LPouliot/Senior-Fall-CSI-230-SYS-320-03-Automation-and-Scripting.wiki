@@ -180,7 +180,7 @@ $link.outerHTML  `# '<a href="#">Click me</a>'`
 
 * href
 * * The URL that a link points to.
-* * <a href="https://example.com/">Visit</a>
+* * `<a href="https://example.com/">Visit</a>`
 ```
 >
 > $link.href  # "https://example.com"
