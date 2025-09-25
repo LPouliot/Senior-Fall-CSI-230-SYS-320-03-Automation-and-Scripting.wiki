@@ -113,10 +113,12 @@ When you use Invoke-WebRequest, PowerShell automatically parses the HTML and exp
 * $scraped_links = Invoke-WebRequest -TimeoutSec 5 https://classlist.champlain.edu/show/courses/semester/fall/type/dayevening
 
 * * The invoke-webrequest means that it is scraping the HTML for the provided webpage with a timeout of 5 seconds.
+```
 > 
 > All of the HTML is now stored in that variable.
 >
 > Setting a timeout helps when a website isn’t responding. It will drop the connection attempts after 5 seconds.
+```
 
 * $scraped_links.Links
 
@@ -148,6 +150,7 @@ $link.outerHTML  # '<a href="#">Click me</a>'
 * tabindex
 * * Controls the tab order when navigating with the keyboard.
 * * Can be:
+```
 > Positive integer → explicit tab order
 >
 > 0 → follows default tab order
@@ -155,27 +158,33 @@ $link.outerHTML  # '<a href="#">Click me</a>'
 > -1 → element is focusable programmatically, but not via Tab key
 >
 > <a href="#" tabindex="2">Next</a>
+```
 
 * class
 * * Lists CSS classes assigned to the element.
 * * Useful for styling or selecting elements.
 * * <a href="#" class="btn primary">Click me</a>
+```
 >
 > $link.class  # "btn primary"
+```
 
 * aria-label
 * * Accessibility attribute that provides a text label for screen readers.
 * * Often used when the visible text is insufficient.
 * * <a href="#" aria-label="Go to homepage">🏠</a>
+```
 >
 > $link.getAttribute("aria-label")  # "Go to homepage"
+```
 
 * href
 * * The URL that a link points to.
 * * <a href="https://example.com/">Visit</a>
+```
 >
 > $link.href  # "https://example.com"
-
+```
 
 <img width="1070" height="292" alt="image" src="https://github.com/user-attachments/assets/bba9a765-660b-4d57-bcc4-2e0b9021993c" />
 
