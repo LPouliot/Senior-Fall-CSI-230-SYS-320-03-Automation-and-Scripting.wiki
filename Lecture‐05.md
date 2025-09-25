@@ -110,7 +110,7 @@ PowerShell can scrape links from web pages using Invoke-WebRequest or Invoke-Res
 
 When you use Invoke-WebRequest, PowerShell automatically parses the HTML and exposes useful properties. For example:
 
-* $scraped_links = Invoke-WebRequest -TimeoutSec 5 https://classlist.champlain.edu/show/courses/semester/fall/type/dayevening
+* `$scraped_links = Invoke-WebRequest -TimeoutSec 5 https://classlist.champlain.edu/show/courses/semester/fall/type/dayevening`
 
 * * The invoke-webrequest means that it is scraping the HTML for the provided webpage with a timeout of 5 seconds.
 ```
@@ -129,23 +129,23 @@ When you use Invoke-WebRequest, PowerShell automatically parses the HTML and exp
 
 `Property examples:`
 
-HTML: <a href="#">Click me</a>
+HTML: `<a href="#">Click me</a>`
 * innerText
 * * The text content inside the element, without any HTML tags.
-* * Powershell: $link.innerText   # "Click me"
+* * Powershell: $link.innerText   `# "Click me"`
 
 * outerText
 * * Similar to innerText, but may include formatting/hidden text depending on the browser or context.
 * * Often less used than innerText.
-* * $link.outerText  # "Click me"
+* * $link.outerText  `# "Click me"`
 
 * outerHTML
 The entire HTML of the element, including the element itself and all its children.
-$link.outerHTML  # '<a href="#">Click me</a>'
+$link.outerHTML  `# '<a href="#">Click me</a>'`
 
 * tagName
 * * The type of the HTML tag in uppercase.
-* * $link.tagName    # "A"
+* * $link.tagName    `# "A"`
 
 * tabindex
 * * Controls the tab order when navigating with the keyboard.
@@ -163,7 +163,7 @@ $link.outerHTML  # '<a href="#">Click me</a>'
 * class
 * * Lists CSS classes assigned to the element.
 * * Useful for styling or selecting elements.
-* * <a href="#" class="btn primary">Click me</a>
+* * `<a href="#" class="btn primary">Click me</a>`
 ```
 >
 > $link.class  # "btn primary"
@@ -172,7 +172,7 @@ $link.outerHTML  # '<a href="#">Click me</a>'
 * aria-label
 * * Accessibility attribute that provides a text label for screen readers.
 * * Often used when the visible text is insufficient.
-* * <a href="#" aria-label="Go to homepage">🏠</a>
+* * `<a href="#" aria-label="Go to homepage">🏠</a>`
 ```
 >
 > $link.getAttribute("aria-label")  # "Go to homepage"
