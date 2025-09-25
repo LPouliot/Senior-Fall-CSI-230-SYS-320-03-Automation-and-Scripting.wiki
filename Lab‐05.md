@@ -40,7 +40,9 @@ Create a file here called "index.html"
 
 Note: I suggest checking the option "File name extensions" on file explorer
 
-<img width="608" height="192" alt="image" src="https://github.com/user-attachments/assets/fc1e564c-ab9d-4da8-8788-ca3e3d72afd6" />
+<img width="452" height="109" alt="image" src="https://github.com/user-attachments/assets/3641f392-fb0b-4b2b-9e54-7da7f0f729a6" />
+
+<img width="547" height="20" alt="image" src="https://github.com/user-attachments/assets/21f844fe-3f53-4e7e-9202-11f10fd13ac8" />
 
 Add the following content:
 
