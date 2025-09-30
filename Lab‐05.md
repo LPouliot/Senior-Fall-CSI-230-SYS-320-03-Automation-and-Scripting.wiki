@@ -186,13 +186,11 @@ for ($i=0; $i -lt $ipsUnorganized.count; $i++){
  $ips += [PSCustomObject]@{ "IP" = $ipsUnorganized[$i].Value; }
  }
 
-$ips | Where-Object { $_.IP -ilike "10.*" }
-
 # Filter IPs that start with 10
-$ipsoftens = $ipsoftens | Measure-Object
+$ipsoftens = $ips | Where-Object { $_.IP -like "10.*" }
 
 #Counting Filtered IPs
-$counts | Select-Object Count, Name
+$counts = $ipsoftens | Group-Object -Property IP | Select-Object Count, Name
 ```
 
 ## Functions
