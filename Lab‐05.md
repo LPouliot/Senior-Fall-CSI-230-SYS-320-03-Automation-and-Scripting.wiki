@@ -111,8 +111,65 @@ Get-Content C:\xampp\apache\logs\access.log -tail 5
 Display only logs that contain 404 (Not Found) or 400 (Bad Request)
 
 ```
+#Display only logs that contain 404 (Not Found) or 400 (Bad Request)
+
+Get-Content C:\xampp\apache\logs\access.log | Select-String ' 404 ' , ' 400 '
+```
+
+<img width="910" height="353" alt="image" src="https://github.com/user-attachments/assets/1148f207-692d-4135-aca2-57409d7a7c20" />
+
+
+Display only logs that does NOT contain 200 (OK)
 
 ```
+#Display only logs that does NOT contain 200 (OK)
+
+Get-Content C:\xampp\apache\logs\access.log | Select-String ' 200 ' -NotMatch
+```
+
+<img width="917" height="336" alt="image" src="https://github.com/user-attachments/assets/fbdcb050-fd20-48b9-bebb-4e3db715a661" />
+
+
+From every file with .log extension in the directory, only get logs that contain the word 'error'
+
+```
+# From every file with .log extension in the directory, only get logs that contain the word 'error'
+$A = Get-Content C:\xampp\apache\logs\*.log | Select-String -Pattern 'error'
+
+# Display last 5 elements of the result array
+$A[-5..-1]
+```
+
+<img width="765" height="243" alt="image" src="https://github.com/user-attachments/assets/752aca33-6daa-41a0-bf4d-dd3b88bafb22" />
+
+
+Display only IP addresses for 404 (Not Found) records
+
+```
+# Get only logs that contain 404, save info $notfounds
+
+$notfounds = Get-Content C:\xampp\apache\logs\access.log | Select-String ' 404 '
+
+# Define a regex for IP addresses
+$regex = [regex] "[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}"
+
+# Get $notfound's records that match to the regex
+$ipsUnorganized = $regex.Matches($notfounds).
+
+# Get IPs as pscustomObject
+$ips = @()
+for ($i=0; $i -lt $ipsUnorganized.count; $i++){
+ $ips += [PSCustomObject]@{ "IP" = $ipsUnorganized[$i].Value; }
+ }
+
+$ips | Where-Object { $_.IP -ilike "10.*" }
+```
+
+<img width="607" height="333" alt="image" src="https://github.com/user-attachments/assets/8e458001-7cb0-439d-994a-75e29107f88f" />
+
+
+
+
 
 
 
