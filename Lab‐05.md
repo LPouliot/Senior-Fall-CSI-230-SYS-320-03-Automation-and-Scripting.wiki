@@ -167,9 +167,46 @@ $ips | Where-Object { $_.IP -ilike "10.*" }
 
 <img width="607" height="333" alt="image" src="https://github.com/user-attachments/assets/8e458001-7cb0-439d-994a-75e29107f88f" />
 
+Count $ips from Number 8
 
+```
+# Get only logs that contain 404, save info $notfounds
 
+$notfounds = Get-Content C:\xampp\apache\logs\access.log | Select-String ' 404 '
 
+# Define a regex for IP addresses
+$regex = [regex] "[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}"
+
+# Get $notfound's records that match to the regex
+$ipsUnorganized = $regex.Matches($notfounds).
+
+# Get IPs as pscustomObject
+$ips = @()
+for ($i=0; $i -lt $ipsUnorganized.count; $i++){
+ $ips += [PSCustomObject]@{ "IP" = $ipsUnorganized[$i].Value; }
+ }
+
+$ips | Where-Object { $_.IP -ilike "10.*" }
+
+# Filter IPs that start with 10
+$ipsoftens = $ipsoftens | Measure-Object
+
+#Counting Filtered IPs
+$counts | Select-Object Count, Name
+```
+
+## Functions
+
+Write a function in a file called Apache-Logs.ps1 that will take 3 inputs:
+* A) The page visited or referred from (index.html, page1.html, ...)
+* B) HTTP code returned
+* C) Name of the web browser
+
+Gives 1 output:
+* IP addresses that have visited the given page or referred from, with the given web browser, and got the given HTTP response
+
+Use dot notation to call your function from a file called main.ps1
+(Count the IP addresses as you did in Deliverable 8)
 
 
 
