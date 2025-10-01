@@ -26,6 +26,19 @@ Access to your web page from your web browser and make sure your page works
 
 > *yikes*
 
+## In PowerShell ISE:
+
+## Deliverables: Run and obtain the results from 9 - 13. Share screenshots that include both the code and the result. (Access to your web page as WEB PAGE, and not as the file. Using Invoke-WebRequest is a must.)
+
+
+Get the link count from your web page.
+
+
+
+
+
+
+
 
 
 
