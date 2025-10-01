@@ -206,6 +206,14 @@ Gives 1 output:
 Use dot notation to call your function from a file called main.ps1
 (Count the IP addresses as you did in Deliverable 8)
 
+Apache_Logs.ps1
+```
 
+```
+
+Main.ps1
+```
+
+```
 
 
