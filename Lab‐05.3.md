@@ -63,6 +63,11 @@ List all the classes of JOYC 310 on Mondays, only display Class Code and Times. 
 
 Make a list of all the instructors that teach at least 1 course in one of the courses: SYS, NET, SEC, FOR, CSI, DAT. Sort by name and make it unique
 
+<img width="772" height="527" alt="image" src="https://github.com/user-attachments/assets/4ae8c8d3-034c-4822-8f52-febb7a232eb8" />
+
+Group all the instructors by the number of classes they are teaching, sort by the number of classes they are teaching
+
+<img width="867" height="542" alt="image" src="https://github.com/user-attachments/assets/31323903-05a8-4cfb-82b9-29434a6fc37c" />
 
 
 
