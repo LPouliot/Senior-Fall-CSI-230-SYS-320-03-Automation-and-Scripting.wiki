@@ -8,8 +8,10 @@ Put the following html file in your "C:\xampp\htdocs" directory. Make sure your 
 
 Observe the HTML structure of the page (by right click -> inspect) on your web browser. You should see that the data is in table format.
 
+```
 <tr>  -> Table Row
 <td> -> Table Column
+```
 
 <img width="515" height="272" alt="image" src="https://github.com/user-attachments/assets/a3e05788-d3e0-4100-92dd-50992bd9ece5" />
 
