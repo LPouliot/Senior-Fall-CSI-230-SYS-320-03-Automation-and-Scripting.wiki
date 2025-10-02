@@ -30,15 +30,24 @@
 > [Lab-1](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9004)
 
 ***
-## Week 5: 
+## Week 5: PowerShell and Accessing File Content, Web Scraping, and Regex
 
 > [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9005)
 >
 > [Lab-1](
+>
+> [Lab-2](
+>
+> [Lab-3](
+>
+> [Lab-4](
 
 ***
-## Week 6: 
+## Week 6: Menus and Input Validation
 
+> [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9006)
+>
+> [Lab-1](
 
 
 ***
