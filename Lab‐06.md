@@ -30,9 +30,9 @@ Create a new user and generate some logs with that user for testing
 Upload your final scripts to GitHub and share the link.
 
 
-*** 
+(((( You might want to get the file contents copy pasted to a notepad first and then copy pasted back into scripts files of your choosing (in order to get rid of the special characters that might have been added by GitHub) ))))
 
-You might want to get the file contents copy pasted to a notepad first and then copy pasted back into scripts files of your choosing (in order to get rid of the special characters that might have been added by GitHub)
+***
 
 
 
