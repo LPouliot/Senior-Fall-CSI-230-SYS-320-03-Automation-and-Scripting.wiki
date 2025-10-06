@@ -38,7 +38,7 @@
 >
 > [Lab-2](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9005.1)
 >
-> [Lab-3](
+> [Lab-3](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9005.2)
 >
 > [Lab-4](
 
