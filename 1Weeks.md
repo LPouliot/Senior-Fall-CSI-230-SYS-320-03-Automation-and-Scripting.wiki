@@ -40,7 +40,7 @@
 >
 > [Lab-3](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9005.2)
 >
-> [Lab-4](
+> [Lab-4](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9005.3)
 
 ***
 ## Week 6: Menus and Input Validation
