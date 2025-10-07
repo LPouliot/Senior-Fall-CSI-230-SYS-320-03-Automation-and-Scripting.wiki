@@ -36,7 +36,7 @@ Has functions that are related to users of the local system.
 
 ## String helper:
 
-function - getMatchingLines
+`function - getMatchingLines`
 * Global Variables - $contents, $lookline  
 * Input - Text with multiple lines 
 * Keyword 
@@ -45,43 +45,43 @@ function - getMatchingLines
 
 ## Event Logs:
 
-function - getLogInAndOffs
+`function - getLogInAndOffs`
 * Global Variables - $timeback 
 * Output - A table of all login and outs information by time generated, ID, type, and user
 * Returns - $loginoutsTable 
 
-function - getFailedLogins 
+`function - getFailedLogins`
 * Global Variables - $timeback 
 * Output - A table of all failed login information by time generated, ID, failed event, and user
 * Returns - $failedloginsTable
 
 ## Users: 
 
-function - getEnabledUsers 
+`function - getEnabledUsers`
 * Output - Gets all local users with Name, SID
 * Returns - $enabledUsers 
 
 
-function - getNotEnabledUsers 
+`function - getNotEnabledUsers`
 * Output - Gets all non-local users with Name, SID
 * Returns - $notEnabledUsers 
 
-function - createAUser 
+`function - createAUser`
 * Global Variables - $name, $password 
 * Output - Creates a new user, has to make a new password, and should be disabled  
 * Ends - $newUser 
 
-function - removeAUser 
+`function - removeAUser`
 * Global Variables - $name
 * Output - Removes a user  
 * Ends - $userToBeDeleted
 
-function - disableAUser 
+`function - disableAUser` 
 * Global Variables - $name 
 * Output - Disables a user  
 * Ends - $userToBeDeleted 
 
-function - enableAUser 
+`function - enableAUser` 
 * Global Variables - $name 
 * Output - Enables a user   
 * Ends - $userToBeEnabled  
