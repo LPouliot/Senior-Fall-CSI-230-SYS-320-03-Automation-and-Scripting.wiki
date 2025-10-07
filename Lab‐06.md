@@ -34,6 +34,8 @@ Has functions that are related to users of the local system.
 
 ***
 
+# RUN POWERSHELL AS ADMIN - WILL SAVE A LOT OF GRIEF
+
 ## String helper:
 
 `function - getMatchingLines`
@@ -85,7 +87,6 @@ Has functions that are related to users of the local system.
 * Global Variables - $name 
 * Output - Enables a user   
 * Ends - $userToBeEnabled  
-
 
 
 
