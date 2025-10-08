@@ -89,5 +89,12 @@ Has functions that are related to users of the local system.
 * Ends - $userToBeEnabled  
 
 
+*** 
+
+## To allow logins from other users
+
+https://learn.microsoft.com/en-us/answers/questions/3756428/windows-10-the-other-user-option-on-login-screen-i?forum=windows-all&referrer=answers
+
+
 
       
