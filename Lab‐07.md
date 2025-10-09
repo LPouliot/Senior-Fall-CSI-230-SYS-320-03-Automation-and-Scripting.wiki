@@ -77,6 +77,20 @@ Make sure you inspect and understand your functions.
 
 Create a script file called main.ps1. Use dot notation to include the script files Email.ps1, Scheduler.ps1, Configuration.ps1, and Event-Logs.ps1 (from last week). 
 
+<img width="927" height="336" alt="image" src="https://github.com/user-attachments/assets/537f2791-a75f-456c-a11a-aca117cb29f1" />
+
+You need to get 2 emails. 1st at the moment of running the script. 2nd at the scheduled time. 
+
+## `Deliverable-3:` A screenshot of your current configuration
+
+<img width="212" height="88" alt="image" src="https://github.com/user-attachments/assets/ec5ebd12-b4b9-45dd-b9ee-7dc070bb1afc" />
+
+## `Deliverable-4:` A screenshot similar to the one below, showing at risk users emailed at the scheduled time:
+
+<img width="556" height="478" alt="image" src="https://github.com/user-attachments/assets/503a9173-a1b4-4574-97c3-771122691ee4" />
+
+
+
 
 
 
