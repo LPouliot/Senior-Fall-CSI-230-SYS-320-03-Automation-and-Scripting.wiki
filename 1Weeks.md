@@ -54,8 +54,11 @@
 
 
 ***
-## Week 7: 
+## Week 7: Scheduled Email Reports
 
+> [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9007)
+>
+> [Lab-1](
 
 ***
 ## Week 8: 
