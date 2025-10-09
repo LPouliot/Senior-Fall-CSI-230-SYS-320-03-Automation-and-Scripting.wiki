@@ -57,6 +57,17 @@ Create a script file called Email.ps1. Have a function called SendAlertEmail in 
 <img width="817" height="183" alt="image" src="https://github.com/user-attachments/assets/dc2a75ce-c86c-497b-bec7-b9e1cea54992" />
 
 
+## `Deliverable-2:` A screenshot of the email you received. No GitHub link is required.  Like the one here:
+
+<img width="831" height="193" alt="image" src="https://github.com/user-attachments/assets/ae86b4cf-679d-4814-a12e-80d12432442c" />
+
+
+<img width="651" height="32" alt="image" src="https://github.com/user-attachments/assets/2ef2e70d-aeec-48b9-99fd-0d2af3c7a13c" />
+
+
+
+
+
 
 
 
