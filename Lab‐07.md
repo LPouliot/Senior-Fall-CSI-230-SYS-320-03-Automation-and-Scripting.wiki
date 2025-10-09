@@ -64,6 +64,20 @@ Create a script file called Email.ps1. Have a function called SendAlertEmail in 
 
 <img width="651" height="32" alt="image" src="https://github.com/user-attachments/assets/2ef2e70d-aeec-48b9-99fd-0d2af3c7a13c" />
 
+## Scheduler
+
+Create a script file called Scheduler.ps1. Add the following content in it.
+
+<img width="1044" height="748" alt="image" src="https://github.com/user-attachments/assets/a3ccf2d8-7e58-4280-8693-9db6c38b8016" />
+
+Make sure you inspect and understand your functions.
+
+
+## Putting it all Together
+
+Create a script file called main.ps1. Use dot notation to include the script files Email.ps1, Scheduler.ps1, Configuration.ps1, and Event-Logs.ps1 (from last week). 
+
+
 
 
 
