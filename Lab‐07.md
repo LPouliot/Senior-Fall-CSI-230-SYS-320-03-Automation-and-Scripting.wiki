@@ -39,6 +39,24 @@ There will be 3 functions in your script
 
 ## `Deliverable-1: `Screenshot of your script running with option-1, option-2, and option-3. No GitHub link is required. Like the screenshot given here:
 
+<img width="388" height="562" alt="image" src="https://github.com/user-attachments/assets/03799164-41c3-40f6-a3af-0f80625dc03d" />
+
+## PowerShell Email
+
+We will have a configuration file called configuration.txt
+
+Use the following link to create an app password: 
+* [https://security.google.com/settings/security/apppasswordsLinks to an external site.](https://security.google.com/settings/security/apppasswords)
+
+named it PowerShellApp.
+
+Keep Password safe!!
+
+Create a script file called Email.ps1. Have a function called SendAlertEmail in this script file that will take 1 parameter called $Body.
+
+<img width="812" height="192" alt="image" src="https://github.com/user-attachments/assets/b5a17a1a-81a3-42ce-96dd-0b803c6197d2" />
+
+
 
 
 
