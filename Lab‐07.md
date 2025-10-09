@@ -54,8 +54,7 @@ Keep Password safe!!
 
 Create a script file called Email.ps1. Have a function called SendAlertEmail in this script file that will take 1 parameter called $Body.
 
-<img width="812" height="192" alt="image" src="https://github.com/user-attachments/assets/b5a17a1a-81a3-42ce-96dd-0b803c6197d2" />
-
+<img width="817" height="183" alt="image" src="https://github.com/user-attachments/assets/dc2a75ce-c86c-497b-bec7-b9e1cea54992" />
 
 
 
