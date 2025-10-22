@@ -9,6 +9,8 @@ You are in charge of writing PowerShell scripts that will scrape their web page 
 
 ### `Challenge-1:` Write a PowerShell function that obtains IOC from the given web page. The results should look like this:
 
+<img width="533" height="480" alt="image" src="https://github.com/user-attachments/assets/b363e8c0-0ea0-41e8-b9b1-fd6f91da806d" />
+
 
 ***
 
