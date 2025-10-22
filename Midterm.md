@@ -20,6 +20,9 @@ Here is the access.log file you can work on: [https://drive.google.com/file/d/1I
 
 The results should look like this:
 
+<img width="853" height="567" alt="image" src="https://github.com/user-attachments/assets/1c739d17-e326-4760-8e3c-d1b4fe70a4cd" />
+
+
 *** 
 
 ### `Challenge-3:` Write a PowerShell function that takes the logs and indicators as input and return only the logs that contain any of the indicators in the Page property.
