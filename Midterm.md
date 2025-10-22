@@ -35,6 +35,9 @@ Share screenshots of both code and results for every challenge. No GitHub submis
 If you are not sure how much of the results will fit into the screenshots, look at the example screenshots that I have above. You can share different screenshots for your script and its results. However, for each challenge, there has to be at least 1 script screenshot and 1 results screenshot. 
 
 
+<img width="1104" height="1004" alt="image" src="https://github.com/user-attachments/assets/8a390c2d-f8d0-4fbb-ae6d-b941ee4a26c4" />
+
+<img width="1557" height="1013" alt="image" src="https://github.com/user-attachments/assets/b7a7260a-7e61-4a00-a401-df8f486e90a2" />
 
 
 
