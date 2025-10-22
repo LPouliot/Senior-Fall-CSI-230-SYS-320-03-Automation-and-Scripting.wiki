@@ -20,7 +20,7 @@ Here is the access.log file you can work on: [https://drive.google.com/file/d/1I
 
 The results should look like this:
 
-<img width="853" height="567" alt="image" src="https://github.com/user-attachments/assets/1c739d17-e326-4760-8e3c-d1b4fe70a4cd" />
+<img width="838" height="568" alt="image" src="https://github.com/user-attachments/assets/50c0ccb0-b2eb-47fb-a03e-bfa0bb9668b5" />
 
 
 *** 
