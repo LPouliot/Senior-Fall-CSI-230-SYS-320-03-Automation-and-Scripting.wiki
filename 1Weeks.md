@@ -61,8 +61,9 @@
 > [Lab-1](
 
 ***
-## Week 8: 
+## Week 8: Midterm
 
+[Midterm](
 
 ***
 ## Week 9: 
