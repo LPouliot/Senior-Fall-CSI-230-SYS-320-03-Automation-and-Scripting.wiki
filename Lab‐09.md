@@ -1,7 +1,6 @@
 # Configure Nano
 
 In order to configure the text editor nano:
-* Be in root first 
 
 ```
 nano ~/.nanorc
