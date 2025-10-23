@@ -63,10 +63,14 @@
 ***
 ## Week 8: Midterm
 
-[Midterm](
+[Midterm](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Midterm)
 
 ***
-## Week 9: 
+## Week 9: Linux Bash Basics
+
+> [Lecture](
+>
+> [Lab-1](
 
 
 ***
