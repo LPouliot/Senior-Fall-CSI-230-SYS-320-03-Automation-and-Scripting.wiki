@@ -26,14 +26,17 @@ The following bash script takes 1 input. Which is the network prefix for a /24 n
 ## Deliverable-1: Complete the script above. Share screenshots that are similar to the ones above. 
 
 Show the script
+
 <img width="528" height="207" alt="image" src="https://github.com/user-attachments/assets/1c9c680d-0803-49ca-83c2-e73143165dca" />
 
 
 Show the script running without any input given
+
 <img width="535" height="47" alt="image" src="https://github.com/user-attachments/assets/f0b64cae-f40b-44f0-a1c2-222abd49bec6" />
 
 
 Show the script running with proper input provided
+
 <img width="578" height="310" alt="image" src="https://github.com/user-attachments/assets/07683d4d-3b49-43ab-8bbd-a2f81497bc74" />
 ggit
 
