@@ -21,7 +21,7 @@ The following bash script takes 1 input. Which is the network prefix for a /24 n
 
 
 
-
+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
 
 
 
