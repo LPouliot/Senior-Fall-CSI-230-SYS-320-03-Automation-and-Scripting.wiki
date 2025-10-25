@@ -40,7 +40,22 @@ Show the script running with proper input provided
 <img width="578" height="310" alt="image" src="https://github.com/user-attachments/assets/07683d4d-3b49-43ab-8bbd-a2f81497bc74" />
 ggit
 
+Lets improve this script. The added lines verify that the input provided is at least 5 characters.
 
+## Deliverable-2: Complete the script above. Share screenshots that are similar to the ones above. 
+
+Show the script
+
+<img width="517" height="252" alt="image" src="https://github.com/user-attachments/assets/9de7dd07-3b84-4945-8176-2f42c2375982" />
+
+
+Show the script running with an input that is less than 5 characters
+
+<img width="561" height="50" alt="image" src="https://github.com/user-attachments/assets/b5b0011d-95fa-4c10-b2d4-6c9dc034a69b" />
+
+Ping your own IP address from terminal to see how a successful response to pinging looks. Should look like this:
+
+<img width="546" height="82" alt="image" src="https://github.com/user-attachments/assets/03e9affd-3177-4e5e-86cd-0f82818d899f" />
 
 
 
