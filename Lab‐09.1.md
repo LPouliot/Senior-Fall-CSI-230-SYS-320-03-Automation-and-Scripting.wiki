@@ -70,10 +70,12 @@ What I should be seeing:
 
 Show the script
 
+<img width="866" height="491" alt="image" src="https://github.com/user-attachments/assets/bee6aa71-2d60-421b-89cf-3813446dbf2a" />
 
 Show the script running and listing active IP addresses (and only IP addresses for each line)
 
-It doesn't produce any results 
+<img width="568" height="93" alt="image" src="https://github.com/user-attachments/assets/d2b5df91-fdc5-45a3-8da3-cbef10565dac" />
+
 
 
 
