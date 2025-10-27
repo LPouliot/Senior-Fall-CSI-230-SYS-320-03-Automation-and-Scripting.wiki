@@ -57,12 +57,23 @@ Ping your own IP address from terminal to see how a successful response to pingi
 
 <img width="546" height="82" alt="image" src="https://github.com/user-attachments/assets/03e9affd-3177-4e5e-86cd-0f82818d899f" />
 
+Use this knowledge, and write a script that pings all the IP addresses in the given network prefix to list active IP addresses.
+
+Hint: 
+* in order to obtain only IP addresses from the result, check out -o and -E options for grep. Or you can obtain the IP address by word sequence from the result. Do a little research.
+
+What I should be seeing:
+
+<img width="1130" height="200" alt="image" src="https://github.com/user-attachments/assets/8beda173-f35c-4979-ac1f-b8d6cdd8ca9e" />
+
+## Deliverable-3: Complete the script above. Share screenshots that are similar to the ones above. 
+
+Show the script
 
 
+Show the script running and listing active IP addresses (and only IP addresses for each line)
 
-
-
-
+It doesn't produce any results 
 
 
 
