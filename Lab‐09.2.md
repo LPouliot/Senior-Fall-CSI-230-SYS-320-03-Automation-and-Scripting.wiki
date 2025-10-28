@@ -16,8 +16,7 @@ You can achieve this by using commands like
 [awk:
 ](https://www.geeksforgeeks.org/awk-command-unixlinux-examples/)
 
-[cut:]
-(https://phoenixnap.com/kb/linux-cut)
+[cut:](https://phoenixnap.com/kb/linux-cut)
 
 Pay special attention to what an active IP address looks like. List only the IP address and not the broadcast address.
 
