@@ -20,7 +20,9 @@ You can achieve this by using commands like
 
 Pay special attention to what an active IP address looks like. List only the IP address and not the broadcast address.
 
+<img width="535" height="77" alt="image" src="https://github.com/user-attachments/assets/631b224d-aa47-448e-9458-77fa6af79056" />
 
+<img width="547" height="57" alt="image" src="https://github.com/user-attachments/assets/3c062876-af37-412e-b0ac-478dde85ba30" />
 
 
 
