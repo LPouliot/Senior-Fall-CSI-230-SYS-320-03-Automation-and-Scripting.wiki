@@ -37,6 +37,23 @@ page2.html
 Browse through your pages from your web browser by clicking on the links a few times (this will create logs):
 
 
+<img width="142" height="125" alt="image" src="https://github.com/user-attachments/assets/fe35c339-43e2-4e88-a7a1-0f75e0974f84" />
+
+<img width="170" height="133" alt="image" src="https://github.com/user-attachments/assets/6723a70d-ffb7-408b-b57a-9c0237a62533" />
+
+<img width="187" height="130" alt="image" src="https://github.com/user-attachments/assets/d0e4a020-94c4-4c3c-9eba-8e52aad2b67b" />
+
+
+Install curl 
+
+Access to your web page using curl
+
+<img width="378" height="232" alt="image" src="https://github.com/user-attachments/assets/d4280bc9-8901-4d61-90e4-9e6f6d7bd217" />
+
+
+Create a script called basic_access_intruder.bash that will access to the web page 20 times in a row:
+
+Create the basic_access_intruder.bash file in week11 directory of your working directory
 
 
 
