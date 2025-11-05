@@ -55,6 +55,14 @@ Create a script called basic_access_intruder.bash that will access to the web pa
 
 Create the basic_access_intruder.bash file in week11 directory of your working directory
 
+1. It will have a for loop that will execute 20 times.
+
+1. In your for loop, call curl (from the screenshot above but with your ip address)
+
+
+
+
+
 
 
 
