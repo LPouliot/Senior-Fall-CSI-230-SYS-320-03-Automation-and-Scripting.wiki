@@ -485,8 +485,106 @@ Line 19 shows tail access.txt - we're just displaying the last few lines to veri
 
 This is a typical ETL pattern - extract the files you need, transform them by merging, and now they're ready for whatever processing you want to do next.
 
+<img width="719" height="388" alt="image" src="https://github.com/user-attachments/assets/aae0f99a-ebd5-4eb7-8711-f7ece93f5633" />
+
+So this script builds on what we just did - it's checking if our merged log file exists before trying to process it, which is good defensive programming.
+
+Line 4 sets our log file variable to "access.txt". 
+
+Then on line 6, we've got an if statement with a file test: if [[ ! -f "${logFile}" ]]. Let me break that down. 
+* The -f tests if a file exists and is a regular file. 
+* The exclamation mark negates it, so we're saying "if this file does NOT exist." 
+* The double brackets give us that more forgiving Bash syntax we talked about earlier.
+
+If the file doesn't exist, line 8 runs our previous script: bash getLogs.bash. 
+* This is calling that merge script we just looked at to create the access.txt file. 
+* Smart automation - don't assume the file is there, check first and create it if needed.
+
+Then after the fi on line 9, we move to line 12 where we actually process the data. 
+* This is a beautiful Unix pipeline: cut -d' ' -f 1 access.txt | sort | uniq.
+* The cut command extracts fields from each line. 
+* We're using -d' ' to say "split on spaces as the delimiter," and -f 1 means "give me the first field" - which is the IP address in Apache logs. 
+* So we're extracting just the IPs.
+* Then we pipe that to sort to alphabetically sort all the IPs. 
+* Finally, uniq removes duplicate consecutive lines - but it only works on sorted data, which is why we need that sort first. 
+* The result is a list of unique IP addresses from the logs.
+
+This is classic Unix philosophy - chain together simple tools to do complex data processing.
+
+## Working with Pre-Determined Rules
+
+<img width="919" height="304" alt="image" src="https://github.com/user-attachments/assets/8d82f459-799b-437c-ad83-7e2021355d97" />
+
+So this slide is about security - specifically, creating a file with indicators of compromise or attack patterns that we want to look for in our logs.
+
+We're building a file called ioc.txt - IOC stands for "Indicators of Compromise." 
+* These are patterns that security folks know are signs of malicious activity.
+
+Look at what we're adding to this file. 
+* First, "etc/passwd" - attackers often try to access the password file to get user information. 
+* Then "/bin/sh" and "/bin/bash" - these are shell access attempts, which could indicate someone trying to execute commands on your server. 
+* The "../" pattern is directory traversal - that's when attackers use ".." to navigate up directory structures and access files they shouldn't be able to reach.
+* And at the bottom, "cmd.exe" - that's a Windows command prompt indicator. 
+* * If you see that in web server logs on a Linux system, someone's probably running automated scanning tools that don't even know what OS you're running.
+
+The yellow note says these are indicators of attempted attacks, and that's exactly right. 
+* When you see these patterns in HTTP requests to a web server, they're red flags. 
+Legitimate users don't try to access /etc/passwd through a web browser or navigate with directory traversal.
+
+So we're creating this rules file that we can use to scan our access logs and identify suspicious activity. 
+
+It's like building a watchlist - if we see any of these patterns showing up in requests, we know something fishy is going on and we should investigate that IP address or block it.
 
 
+<img width="894" height="384" alt="image" src="https://github.com/user-attachments/assets/4f40f361-2b35-4e10-ba11-8af3c1940acb" />
+
+
+So now we're creating another rules file, but this time it's for legitimate traffic - our allowlist of normal user agents.
+
+We're building useragents.txt with common browser identifiers: Firefox, Chrome, Safari, and Edge. 
+* These are the user agent strings that legitimate visitors would send when they access your website. 
+* When you browse the web, your browser identifies itself, and these are the normal ones you'd expect to see.
+
+The yellow note makes an important point - any agent that's NOT in this list will be considered an anomaly. 
+* So if we see user agents like automated scrapers, bots, or weird custom tools, they'll stand out as suspicious. 
+* This is a whitelist approach to security - define what's normal, and anything else is potentially problematic.
+
+Now here's a critical warning at the bottom: "Don't count on -f positions." 
+* This is really important when working with Apache logs. 
+* The field positions can vary depending on your log format configuration.
+
+Look at the two examples shown. When we use cut -d' ' -f 19 on one log file, we get the Firefox user agent string. 
+* But on another log with the same command using -f 22, we get the Chrome user agent. 
+* The user agent isn't always in the same field position because log formats can differ - some include extra fields, some don't.
+* So if you're writing a script that needs to extract user agents, you can't just hardcode field 19 or field 22. 
+* You need to be smarter about it - maybe search for the pattern in the line, or use more sophisticated parsing. 
+* Field positions in logs are unreliable, especially if your log format changes or you're processing logs from different sources.
+
+## Simulated Attack
+
+<img width="911" height="359" alt="image" src="https://github.com/user-attachments/assets/986bb4f2-6bd2-48ba-9d39-848816d5c6b0" />
+
+
+Alright, so this is showing a simulated attack in action - someone trying to exploit the server by requesting "/bin/bash" through their web browser.
+
+Look at the URL bar at the top. 
+* They're trying to access "172.25.2.104/bin/bash" - that's attempting to execute the Bash shell through the web server, which obviously shouldn't be possible. 
+* The server correctly returns a 404 "Not Found" error because, thankfully, the web server isn't configured to let you just execute shell commands through HTTP requests.
+
+But here's the key - even though the attack failed, it still shows up in the logs. 
+* Look at the bottom section. 
+* We're using tail access.txt | egrep -i -f ioc.txt - let me break that down. 
+* * We're looking at the end of the access log with tail, then piping it through egrep, which is extended grep. 
+* * The -i flag makes it case-insensitive, and -f ioc.txt tells it to use the patterns from our IOC file that we created earlier.
+
+And boom - there's the log entry showing the attempted attack. 
+* You can see "GET /bin/bash HTTP/1.1" with a 404 response code. 
+* The IP address 172.25.2.69 is the attacker. 
+* Even though the request failed, we caught it because "/bin/bash" was in our IOC rules file.
+
+This is exactly why we create those indicator files - so we can quickly scan logs and identify malicious activity. 
+
+The attack didn't succeed, but now we know that IP address is probing for vulnerabilities and we can take action - maybe block it, investigate further, or at least keep an eye on it.
 
 
 
