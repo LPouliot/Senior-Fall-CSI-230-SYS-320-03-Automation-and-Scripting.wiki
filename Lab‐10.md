@@ -59,10 +59,24 @@ Create the basic_access_intruder.bash file in week11 directory of your working d
 
 1. In your for loop, call curl (from the screenshot above but with your ip address)
 
+## `Deliverable-2:` Share screenshot of the contents of your basic_access_intruder.bash and screenshot of it running like one below:
+
 <img width="448" height="334" alt="image" src="https://github.com/user-attachments/assets/bf16e965-f421-4f27-8824-edfd6e73fc62" />
 
-
 <img width="1447" height="871" alt="image" src="https://github.com/user-attachments/assets/e46ecf83-59e6-4b08-9914-819018533458" />
+
+## Accessing Ubuntu Apache Logs:
+
+Your Apache logs will be under /var/log/apache2/
+
+<img width="547" height="29" alt="image" src="https://github.com/user-attachments/assets/d02a43ae-f3ed-4a21-8104-c31afbae051b" />
+
+You can use cat, tail, head and similar terminal commands to obtain the contents of a file
+
+
+
+
+
 
 
 
