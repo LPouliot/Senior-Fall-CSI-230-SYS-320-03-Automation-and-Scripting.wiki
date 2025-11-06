@@ -59,8 +59,10 @@ Create the basic_access_intruder.bash file in week11 directory of your working d
 
 1. In your for loop, call curl (from the screenshot above but with your ip address)
 
+<img width="448" height="334" alt="image" src="https://github.com/user-attachments/assets/bf16e965-f421-4f27-8824-edfd6e73fc62" />
 
 
+<img width="1447" height="871" alt="image" src="https://github.com/user-attachments/assets/e46ecf83-59e6-4b08-9914-819018533458" />
 
 
 
