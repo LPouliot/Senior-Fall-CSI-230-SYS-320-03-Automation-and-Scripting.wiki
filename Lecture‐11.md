@@ -190,9 +190,19 @@ Look at the syntax here.
 * So if you're more comfortable with traditional for loops from other languages, this is your friend. Use what makes sense to you.
 
 
-Writing to files in loop
-* > Overwrites
-* >> Appends
+**Writing to files in loop**
+```
+> Overwrites
+```
+
+```
+>> Appends
+```
+
+Refresh
+```
+;>>
+```
 
 You can use
 ```
@@ -202,6 +212,32 @@ Instead of touch to refresh the file everytime
 
 <img width="713" height="519" alt="image" src="https://github.com/user-attachments/assets/0a6f6628-0970-4631-8ec0-afc449d08526" />
 
+
+Alright, so now we're combining loops with file I/O - writing to files within a loop, which is super common in scripting.
+
+First, we use touch tmpfile.txt to create an empty file. 
+
+Then we loop through our string character by character like we've been doing, but now instead of just echoing to the screen, we're redirecting the output to a file using >>.
+* This is crucial - the double greater-than sign >> means append. 
+* Each time through the loop, we're adding a new line to the file without erasing what was already there. 
+* So iteration one writes "H", iteration two adds "He", iteration three adds "Hel", and so on. 
+* By the end, our file contains all those progressive substrings, one per line.
+* When we cat the file at the end, you can see all our accumulated lines - that's the power of >> for appending.
+
+
+Now, if we had used a single > instead of >>, that would overwrite the file each time. 
+* So we'd only end up with the last line "Hello Bash" in the file because each iteration would wipe out the previous content. 
+* That's usually not what you want in a loop.
+
+
+```
+:> tmpfile.txt
+```
+* is a neat little trick!\
+* Here’s what’s happening step by step:
+* * `:` is the null command in Bash — it basically means “do nothing successfully.”
+* * `>` is redirection, which sends output to a file.
+* * tmpfile.txt is the file being written to.
 
 
 
