@@ -248,3 +248,29 @@ Now, if we had used a single > instead of >>, that would overwrite the file each
 
 <img width="804" height="459" alt="image" src="https://github.com/user-attachments/assets/ebf3f9be-8260-472a-9f1c-6ff9ac6a28db" />
 
+Okay, so now we're doing the opposite - reading from a file inside a loop. 
+
+This is a really common pattern you'll use all the time.
+* First, we create and populate the file just like before using > tmpfile.txt to initialize it, then our loop appends all those progressive substrings.
+* Now here's the new part - the while read loop at the bottom. 
+* * This is the standard way to read a file line by line in Bash. 
+* * The syntax is while read -r line. 
+> The -r flag is important - it tells read to treat backslashes literally instead of as escape characters. 
+>
+> Without it, you could lose data if your file has backslashes in it. 
+>
+> The variable line will hold each line of the file as we iterate through.
+
+<img width="906" height="522" alt="image" src="https://github.com/user-attachments/assets/0d400739-8816-4ba3-be61-96313127bd60" />
+
+
+
+
+
+
+
+
+
+
+
+
