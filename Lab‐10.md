@@ -73,8 +73,27 @@ Your Apache logs will be under /var/log/apache2/
 
 You can use cat, tail, head and similar terminal commands to obtain the contents of a file
 
+<img width="213" height="82" alt="image" src="https://github.com/user-attachments/assets/15c6681e-9bc8-4e50-8517-b263b859f90f" />
 
+<img width="536" height="70" alt="image" src="https://github.com/user-attachments/assets/d284c335-b02b-41bb-b4cf-5097d600d9dd" />
 
+You can use grep, awk and similar commands to filter the contents of a file
+
+<img width="222" height="145" alt="image" src="https://github.com/user-attachments/assets/6d4b2d3b-8fdd-4daf-b818-482249e915fb" />
+
+<img width="577" height="130" alt="image" src="https://github.com/user-attachments/assets/dec77bce-c686-41a4-a4e2-5439613f8f8e" />
+
+The following script separates the lines (cuts) by space (' ') and only displays 1st and 4th. trim (tr) by delimeter "[" gets rid of the character "["
+
+<img width="296" height="182" alt="image" src="https://github.com/user-attachments/assets/e0de4625-16ca-48cb-b0b1-69bb20fc4b36" />
+
+<img width="533" height="95" alt="image" src="https://github.com/user-attachments/assets/19bedc73-be3b-4437-9bad-912de64bca47" />
+
+## `Deliverable-3:` Utilizing a series of pipes (using "|") with cut, grep, and trim to display only IP address and page name, for records that indicate access to page2.html. Share a screenshot of the contents of your bash file and a screenshot of your script running the one below (but for page2.html):
+
+<img width="465" height="250" alt="image" src="https://github.com/user-attachments/assets/f7822fc3-aba6-46ed-818a-4ed615df17f1" />
+
+<img width="535" height="57" alt="image" src="https://github.com/user-attachments/assets/1a959143-baee-43c3-a75b-86af9aefb80d" />
 
 
 
