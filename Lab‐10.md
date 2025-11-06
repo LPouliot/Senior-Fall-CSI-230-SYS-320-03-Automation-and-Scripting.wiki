@@ -91,9 +91,36 @@ The following script separates the lines (cuts) by space (' ') and only displays
 
 ## `Deliverable-3:` Utilizing a series of pipes (using "|") with cut, grep, and trim to display only IP address and page name, for records that indicate access to page2.html. Share a screenshot of the contents of your bash file and a screenshot of your script running the one below (but for page2.html):
 
-<img width="465" height="250" alt="image" src="https://github.com/user-attachments/assets/f7822fc3-aba6-46ed-818a-4ed615df17f1" />
+<img width="662" height="264" alt="image" src="https://github.com/user-attachments/assets/a73d0aa2-821e-40a7-b582-05491628d888" />
 
-<img width="535" height="57" alt="image" src="https://github.com/user-attachments/assets/1a959143-baee-43c3-a75b-86af9aefb80d" />
+<img width="538" height="63" alt="image" src="https://github.com/user-attachments/assets/3a4fbaf5-cadf-4188-8ddb-50a579a4de44" />
+
+## Function Processing Ubuntu Apache Logs:
+
+You can create functions to access content in specific ways
+
+<img width="598" height="350" alt="image" src="https://github.com/user-attachments/assets/df48688e-0699-41cc-8f0f-c540e1b2afbc" />
+
+You can further process the results of one function by using echo on the variable where the results are saved:
+
+<img width="303" height="200" alt="image" src="https://github.com/user-attachments/assets/cfdb5e0f-6fff-40b6-b554-396c4118b099" />
+
+<img width="612" height="180" alt="image" src="https://github.com/user-attachments/assets/3a9554fd-37a9-4269-815e-700d55aa1df6" />
+
+
+## `Deliverable-4:` Create a function that is called pageCount. This function will return how many times each page was accessed. Share a screenshot of your script. Share a screenshot of your script running like the one below:
+
+**Hint:** You can list only the pages accessed. Then research what "sort, and uniq" commands do in bash. 
+
+<img width="496" height="276" alt="image" src="https://github.com/user-attachments/assets/37b832b1-628e-4830-8637-50d48d644b16" />
+
+<img width="603" height="73" alt="image" src="https://github.com/user-attachments/assets/e03f6c77-c2b2-4718-a5bd-99256ece1272" />
+
+
+
+
+
+
 
 
 
