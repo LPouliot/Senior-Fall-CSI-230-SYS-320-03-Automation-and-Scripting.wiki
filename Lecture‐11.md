@@ -123,7 +123,7 @@ Alright, so now we're dealing with binary and decimal conversions in Bash, which
 
 Starting at line 19, we've got a binary number stored as a string - "11011". 
 
-Now, to convert that binary to decimal, we use this syntax: $((2#${newVarBinary})). 
+Now, to convert that binary to decimal, we use this syntax: `$((2#${newVarBinary})).` 
 * Let me break that down. The double parentheses tell Bash we're doing arithmetic. 
 * The 2# prefix tells Bash "hey, interpret what comes next as base-2," which is binary. 
 * So we're saying "take this binary number and convert it to decimal." The result is 27, which you can see in the output.
