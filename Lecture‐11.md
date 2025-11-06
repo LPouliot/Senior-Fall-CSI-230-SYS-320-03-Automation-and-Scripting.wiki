@@ -238,7 +238,13 @@ Now, if we had used a single > instead of >>, that would overwrite the file each
 * * `:` is the null command in Bash — it basically means “do nothing successfully.”
 * * `>` is redirection, which sends output to a file.
 * * tmpfile.txt is the file being written to.
+* So when you run :> tmpfile.txt, you’re saying:
+* * “Run a command that does nothing, but redirect its (empty) output to this file.”
 
+* Result:
+* * If the file doesn’t exist, it’s created (just like touch tmpfile.txt).
+* * If the file already exists, it’s emptied (truncated) — cleared to size 0 bytes.
+* * Essentially, :> tmpfile.txt “refreshes” or “clears” the file every time, whereas touch tmpfile.txt just updates its timestamp but keeps the content.
 
-
+<img width="804" height="459" alt="image" src="https://github.com/user-attachments/assets/ebf3f9be-8260-472a-9f1c-6ff9ac6a28db" />
 
