@@ -88,7 +88,7 @@
 ***
 ## Week 11: Linux Bash Flow Control
 
-> [Lecture](
+> [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9011)
 >
 > [Lab-1](
 
