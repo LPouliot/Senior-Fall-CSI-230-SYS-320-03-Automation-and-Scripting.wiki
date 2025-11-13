@@ -94,8 +94,11 @@
 
 
 ***
-## Week 12: 
+## Week 12: Linux Bash Scheduled Email Reports
 
+> [Lecture](
+>
+> [Lab-1](
 
 ***
 ## Week 13: 
