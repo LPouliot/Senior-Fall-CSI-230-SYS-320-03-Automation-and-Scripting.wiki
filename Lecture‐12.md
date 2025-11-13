@@ -176,12 +176,18 @@ You can obtain web pages with network communication tools such as curl
 
 Then process the information yourself 
 
+You can also view the cronjobs without going into the text editor using crontab -l
+
+The -l flag stands for 'list'. This command displays your current crontab without opening an editor. It's a read-only view of your scheduled tasks.
+
+
 <img width="1645" height="358" alt="image" src="https://github.com/user-attachments/assets/11dc3f4f-cc3d-4d0b-82e9-257740a563e8" />
 
 ## /etc/crontab
 
 Run cat /etc/crontab to get information on how to define tasks.
 
+<img width="1643" height="404" alt="image" src="https://github.com/user-attachments/assets/781fe02c-eaa9-497f-b47f-daac77c7c58c" />
 
 
 
