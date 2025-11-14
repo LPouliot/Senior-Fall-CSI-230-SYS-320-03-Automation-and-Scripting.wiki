@@ -42,10 +42,33 @@ Have getLogins function implemented. It has Todo items for getFailedLogins funct
 
 ## `For deliverables 2 and 3` - share screenshots of your script and received emails
 
+<img width="507" height="437" alt="image" src="https://github.com/user-attachments/assets/de709a2f-add5-4f88-8d78-0f9b19f3d7e6" />
+
+<img width="485" height="173" alt="image" src="https://github.com/user-attachments/assets/c5e69b96-d804-4009-b5fd-d9ea63413fff" />
+
+<img width="498" height="92" alt="image" src="https://github.com/user-attachments/assets/aa6a1a69-6e99-40ca-8b27-6ecfb06f0916" />
 
 
+## Scheduling with cron
+
+Listing scheduled tasks:
+
+`crontab -l`     => Should give "co crontab for ..." in the beginning
 
 
+## Editing scheduled tasks:
+
+`crontab -e`
+
+For the editor, I have chosen nano. You can choose what you want.
+*  -> 1  (for nano) 
+* This will open the tasks file.
+
+Read the explanations to get familiar with adding tasks.
+
+<img width="496" height="117" alt="image" src="https://github.com/user-attachments/assets/9d4b8a63-5dd0-4ae7-ab86-9527c2a277f8" />
+
+<img width="552" height="275" alt="image" src="https://github.com/user-attachments/assets/c34f9074-238c-4d2a-b5a6-22ac0dab8a38" />
 
 
 
