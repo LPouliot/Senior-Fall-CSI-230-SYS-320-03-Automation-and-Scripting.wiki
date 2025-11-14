@@ -100,6 +100,6 @@ chmod +x userlogs.bash
 
 ## `Deliverable-5:` Screenshots of received emails that match to the scheduled task listed.
 
-
+<img width="1413" height="97" alt="image" src="https://github.com/user-attachments/assets/bbc3dfeb-2e5d-457d-85a2-c484e3d3dcf1" />
 
 
