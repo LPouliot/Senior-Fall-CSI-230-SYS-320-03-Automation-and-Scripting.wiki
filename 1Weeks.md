@@ -98,7 +98,7 @@
 
 > [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9012)
 >
-> [Lab-1](
+> [Lab-1](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9012)
 >
 > [Lab-2](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9012.1)
 
