@@ -71,4 +71,35 @@ Read the explanations to get familiar with adding tasks.
 <img width="552" height="275" alt="image" src="https://github.com/user-attachments/assets/c34f9074-238c-4d2a-b5a6-22ac0dab8a38" />
 
 
+To run your script everyday at 15:20 (3.20pm) (don't forget to adjust the time and path for yourself)
+
+For me, I set it at 10:45 pm
+
+```
+45 22 * * * /bin/bash -c "/home/fpaligu/SYS320-01/week14/userlogs-1.bash"
+```
+
+<img width="651" height="298" alt="image" src="https://github.com/user-attachments/assets/407d6aec-15fc-425e-acc6-3ca8ef8314a8" />
+
+To learn how to define tasks better: cat /etc/crontab
+* This will give you an example job/task definition
+
+<img width="535" height="282" alt="image" src="https://github.com/user-attachments/assets/e5c463ff-3271-460a-8416-4ade58241a7a" />
+
+You can use "crontab -l" to see if your task has been added successfully.
+
+## Permissions:
+
+You might need to give execute permissions to your script for cron to be able to execute it.
+
+chmod +x userlogs.bash
+
+## `Deliverable-4:` Screenshot of scheduled task listed with "crontab -l"
+
+<img width="643" height="295" alt="image" src="https://github.com/user-attachments/assets/65d497dc-5e93-4a59-bb23-ffdb2895b773" />
+
+## `Deliverable-5:` Screenshots of received emails that match to the scheduled task listed.
+
+
+
 
