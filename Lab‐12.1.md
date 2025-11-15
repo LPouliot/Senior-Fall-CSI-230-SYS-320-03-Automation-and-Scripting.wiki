@@ -7,6 +7,15 @@ https://www.howtoforge.com/tutorial/trigger-commands-on-file-or-directory-change
 
 Incron is similar to cron, but instead of running commands based on time, it can trigger commands when file or directory events occur (e.g. a file modification, changes of permissions, etc.).
 
+To ensure champuser and root can use incron:
+
+```
+sudo /etc/incron.allow
+```
+
+<img width="707" height="81" alt="image" src="https://github.com/user-attachments/assets/b608e32e-c762-4932-82e2-bb2557520968" />
+
+
 Create an IN-ACCESS rule for the file userlogs.bash , such that:
 * When the file is accessed, a script called access.bash will be executed.
 * access.bash will log the file access to file called fileaccesslog.txt and
