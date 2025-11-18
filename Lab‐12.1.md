@@ -22,6 +22,12 @@ Create an IN-ACCESS rule for the file userlogs.bash , such that:
 * email user the contents of fileaccesslog.txt
 
 
+## `Deliverable-1:` Screenshot of the output of incrontab -l
+
+
+
+
+## `Deliverable-2:` Screenshot of the email you have received after accessing the file.
 
 
 
