@@ -24,7 +24,7 @@ Create an IN-ACCESS rule for the file userlogs.bash , such that:
 
 ## `Deliverable-1:` Screenshot of the output of incrontab -l
 
-
+<img width="942" height="37" alt="image" src="https://github.com/user-attachments/assets/fc011531-5061-48f1-a04e-6a9d65631587" />
 
 
 ## `Deliverable-2:` Screenshot of the email you have received after accessing the file.
