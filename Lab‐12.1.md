@@ -32,6 +32,7 @@ Create an IN-ACCESS rule for the file userlogs.bash , such that:
 
 Unsure why it is still not working to send an email and produce content within the txt file
 
+I attempted to change the script a few times, even deleting and redoing to ensure it was a typo, but it doesn't seem to want to put information within the text file and send it out.
 
 
 
