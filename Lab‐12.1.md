@@ -30,7 +30,7 @@ Create an IN-ACCESS rule for the file userlogs.bash , such that:
 ## `Deliverable-2:` Screenshot of the email you have received after accessing the file.
 
 
-
+Unsure why it is still not working to send an email and produce content within the txt file
 
 
 
