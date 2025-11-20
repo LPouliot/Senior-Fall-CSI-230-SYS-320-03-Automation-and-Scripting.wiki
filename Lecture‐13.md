@@ -283,6 +283,7 @@ Comment out lines - prepend # to every line
 * * We are substituting a # at the beginning of every line, which effective comments out ever existing line in a script.
 
 Remove trailing whitespace - those annoying spaces at end of lines
+```
 * 's/[[:space:]]*$//'
 * * s is the substitute command
 * * [[:space:]]*$ is the regex that matches whitespace
@@ -291,6 +292,7 @@ Remove trailing whitespace - those annoying spaces at end of lines
 * * In regex the dollar sign ($) is an anchor that matches the very end of a line.
 * * // is an empty replacement string. Because we have left it empty, whatever is matched will be deleted).
 * * The command sed 's/[[:space:]]*$//' data.txt uses the sed utility to process the file data.txt and remove all trailing whitespace from the end of every line.
+```
 
 ## What do you think is in new.txt?
 
