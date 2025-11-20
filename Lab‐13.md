@@ -26,11 +26,28 @@ assignment1.bash utilizes the courses.txt file created by courses.bash. It has a
 
 ## `Deliverable-1:` Do a little research and explain what the following lines of commands do (separately):
 
-1- xmlstarlet format --html --recover 2>/dev/null
+* https://xmlstar.sourceforge.net/doc/xmlstarlet.txt
 
-2- xmlstarlet select --template --copy-of "//html//body//div//div//table//tr" 
-(what is --copy-of and how is it different than --value-of)
+* xmlstartlet is a set of command-line utilities to query, transform, validate, and edit XML documents.
 
+`xmlstarlet format --html --recover 2>/dev/null`
+* https://askubuntu.com/questions/350208/what-does-2-dev-null-mean 
+* format = formats XML documents
+* --html = input is HTML
+* --recover = try to recover what is parsable 
+* 2> = redirects stdout to a file
+* /dev/null = takes any input and throws it away
+
+
+`xmlstarlet select --template --copy-of "//html//body//div//div//table//tr"`
+* select = select data or query XML documents (XPATH, etc)
+* --template = specify what template is going to be used 
+* --copy-of = print copy of XPATH expression 
+* 
+
+
+`(what is --copy-of and how is it different than --value-of)`
+* 
 
 
 
