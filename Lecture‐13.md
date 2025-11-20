@@ -6,6 +6,8 @@ You can obtain web pages with network communication tools such as curl
 
 Then process the information yourself 
 
+```
+
 Let's start with the basics - how do you actually GET a web page from the command line?
 
 Meet curl - this is your web browser for the terminal
@@ -27,6 +29,7 @@ We need to PROCESS this to extract the information we actually want
 That's what web scraping is; pulling out the useful bits from all this HTML noise
 
 For some of you, you may have used wget before. curl is like wget, but more powerful and flexible. You can use it for GET requests, POST requests, authentication, cookies, etc. It's incredibly versatile
+```
 
 <img width="605" height="170" alt="image" src="https://github.com/user-attachments/assets/bc1ac883-9c68-4049-8858-edb526e98478" />
 
