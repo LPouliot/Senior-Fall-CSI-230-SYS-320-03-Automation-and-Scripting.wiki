@@ -77,7 +77,7 @@
 > [Lab-3](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9009.2)
 
 ***
-## Week 10: 
+## Week 10: Linux Bash Access to File Content
 
 > [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9010)
 >
@@ -103,8 +103,11 @@
 > [Lab-2](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lab%E2%80%9012.1)
 
 ***
-## Week 13: 
+## Week 13: Linux Bash Web Scraping and Processing
 
+> [Lecture](
+>
+> [Lab-1](
 
 ***
 ## Week 14: 
