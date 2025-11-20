@@ -28,8 +28,10 @@ We need to PROCESS this to extract the information we actually want
 
 That's what web scraping is; pulling out the useful bits from all this HTML noise
 
-For some of you, you may have used wget before. curl is like wget, but more powerful and flexible. You can use it for GET requests, POST requests, authentication, cookies, etc. It's incredibly versatile
 ```
+
+For some of you, you may have used wget before. curl is like wget, but more powerful and flexible. You can use it for GET requests, POST requests, authentication, cookies, etc. It's incredibly versatile
+
 
 <img width="605" height="170" alt="image" src="https://github.com/user-attachments/assets/bc1ac883-9c68-4049-8858-edb526e98478" />
 
