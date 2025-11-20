@@ -14,6 +14,7 @@ Add these functions and employ them in the menu. Your menu also needs to display
 
 Here are expected sample ("sample: not all of it") outputs:
 
+<img width="582" height="277" alt="image" src="https://github.com/user-attachments/assets/0261b5ef-c9e0-4ac7-981e-b9ac339fc406" />
 
 
 *** 
@@ -35,6 +36,8 @@ In the slides, there is also explanation of how to merge access.log and access.l
 *** 
 
 ## `Deliverables:` Upload your final scripts to GitHub and share the link. I will test the functions on my own logs. 
+
+
 
 ## `Things that will be tested:`
 * Flow of the menu, new functions, invalid input.
