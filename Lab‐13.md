@@ -43,13 +43,15 @@ assignment1.bash utilizes the courses.txt file created by courses.bash. It has a
 * select = select data or query XML documents (XPATH, etc)
 * --template = specify what template is going to be used 
 * --copy-of = print copy of XPATH expression 
-* 
+* "//html//body//div//div//table//tr" = Copy of these specific areas 
 
 
 `(what is --copy-of and how is it different than --value-of)`
-* 
+* --copy-of prints a copy of the XPATH expression, printing out the text content of the elements selected. Meanwhile --value-of prints a value of the XPATH expression, including tags, attributes, and the entire XML fragment. 
 
+Courses.bash has a problem. Because of this problem, it is not able to scrape Courses.html. 
 
+## `Deliverable-2:` Fix this problem and submit a screenshot of the contents of the courses.txt. It will be similar to this:
 
 
 
