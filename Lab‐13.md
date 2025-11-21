@@ -53,9 +53,12 @@ Courses.bash has a problem. Because of this problem, it is not able to scrape Co
 
 ## `Deliverable-2:` Fix this problem and submit a screenshot of the contents of the courses.txt. It will be similar to this:
 
+<img width="876" height="96" alt="image" src="https://github.com/user-attachments/assets/dc2045be-db5a-46cf-9785-bc51041e6480" />
+
+Hint: 
+* Pay attention to `"//html//body//div//div//table//tr"` while right clicking on Courses.html and inspecting its contents.
 
 
-
-
+## `Deliverable-3:` Complete the TODO items in assignment1.bash and submit your code to GitHub. Share your link.
 
 
