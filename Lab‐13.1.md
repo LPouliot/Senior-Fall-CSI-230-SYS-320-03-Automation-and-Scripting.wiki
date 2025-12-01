@@ -51,3 +51,5 @@ xmlstarlet sel -t -m "//table" -v "." Assignment.html
 ## `Deliverable-1:` Upload your script to GitHub and share the link.
 
 When the script is run, the output should be similar to this:
+
+<img width="1634" height="418" alt="image" src="https://github.com/user-attachments/assets/f6a9dc7e-9a42-4969-857f-e91f40782473" />
