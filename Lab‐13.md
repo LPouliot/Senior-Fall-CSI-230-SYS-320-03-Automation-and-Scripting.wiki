@@ -61,4 +61,7 @@ Hint:
 
 ## `Deliverable-3:` Complete the TODO items in assignment1.bash and submit your code to GitHub. Share your link.
 
+<img width="1650" height="775" alt="image" src="https://github.com/user-attachments/assets/e507bc97-73e6-4739-86e3-8e17752a03ff" />
+
+<img width="1828" height="785" alt="image" src="https://github.com/user-attachments/assets/f570cd54-abf7-4c3e-8506-d8e4aef99b84" />
 
