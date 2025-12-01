@@ -30,6 +30,22 @@ Loop and print values one after another.
 echo .... head -n $i | tail -n 1  => allows you to print specific line of a variable
 ```
 
+### [How to Parse XML File in Bash Script?](https://www.tutorialspoint.com/how-to-parse-xml-file-in-bash-script)
+
+## [XmlStarlet Command Line XML Toolkit User's Guide](https://xmlstar.sourceforge.net/doc/UG/xmlstarlet-ug.html)
+
+## [how to? xmlstarlet to extract HTML data by id](https://stackoverflow.com/questions/22021494/how-to-xmlstarlet-to-extract-html-data-by-id)
+
+## Move the website information onto a HTML page
+
+```
+curl -s http://10.0.17.6/Assignment.html > Assingment.html
+```
+
+## parce xmlstarlet through the new file
+
+
+
 ## `Deliverable-1:` Upload your script to GitHub and share the link.
 
 When the script is run, the output should be similar to this:
