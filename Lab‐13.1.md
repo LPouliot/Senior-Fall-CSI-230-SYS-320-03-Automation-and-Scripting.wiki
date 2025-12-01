@@ -44,7 +44,9 @@ curl -s http://10.0.17.6/Assignment.html > Assingment.html
 
 ## parce xmlstarlet through the new file
 
-
+```
+xmlstarlet sel -t -m "//table" -v "." Assignment.html
+```
 
 ## `Deliverable-1:` Upload your script to GitHub and share the link.
 
