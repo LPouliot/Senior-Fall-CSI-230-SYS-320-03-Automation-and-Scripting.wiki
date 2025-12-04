@@ -107,11 +107,14 @@
 
 > [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9013)
 >
-> [Lab-1](
+> [Lab-1](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9013)
 
 ***
-## Week 14: 
+## Week 14: Bash Input Validation and User-Friendly Functions
 
+> [Lecture](
 
 ***
-## Week 15:
+## Week 15: Final!
+
+[Final Project](
