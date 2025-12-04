@@ -112,7 +112,7 @@
 ***
 ## Week 14: Bash Input Validation and User-Friendly Functions
 
-> [Lecture](
+> [Lecture](https://github.com/LPouliot/Senior-Fall-CSI-230-SYS-320-03-Automation-and-Scripting/wiki/Lecture%E2%80%9014)
 
 ***
 ## Week 15: Final!
