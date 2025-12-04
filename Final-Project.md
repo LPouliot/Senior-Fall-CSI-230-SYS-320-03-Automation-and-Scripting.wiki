@@ -11,7 +11,7 @@ You are in charge of writing Linux Bash scripts that will scrape their web page 
 
 
 
-## Challenge-2: Write a Linux Bash Script that lists the apache logs that contain indicators of compromise
+## `Challenge-2:` Write a Linux Bash Script that lists the apache logs that contain indicators of compromise
 
 The script will take two inputs: log file, ioc file 
 
