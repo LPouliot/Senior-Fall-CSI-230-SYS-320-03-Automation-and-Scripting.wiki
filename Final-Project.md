@@ -29,7 +29,9 @@ After calling "bash htmlReport.bash", you should be able to reach to report.html
 In this section, use a loop
 
 Hint: 
-* You can achieve this by printing `<html>, <body>, <table> tags to the beginning of the file. Then printing </table>, </body>, </html> tags to the end of the file. Loops will be in the middle, reading from report.txt and printing <tr><td> content </tr></td> accordingly.` 
+```
+You can achieve this by printing <html>, <body>, <table> tags to the beginning of the file. Then printing </table>, </body>, </html> tags to the end of the file. Loops will be in the middle, reading from report.txt and printing <tr><td> content </tr></td> accordingly.
+```
 
 
 
