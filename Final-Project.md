@@ -9,6 +9,10 @@ You are in charge of writing Linux Bash scripts that will scrape their web page 
 
 ## `Challenge-1:` Write a Linux Bash Script that obtains IOC from the given web page and save it to a file called IOC.txt. 
 
+<img width="794" height="157" alt="image" src="https://github.com/user-attachments/assets/9eabb8e5-0e13-4f1e-868e-b03c7261800c" />
+
+<img width="946" height="232" alt="image" src="https://github.com/user-attachments/assets/a6b11e1e-34d9-4c4c-9597-445ad0edfc8d" />
+
 
 
 ## `Challenge-2:` Write a Linux Bash Script that lists the apache logs that contain indicators of compromise
