@@ -40,7 +40,7 @@ Hint:
 ```
 You can achieve this by printing <html>, <body>, <table> tags to the beginning of the file. Then printing </table>, </body>, </html> tags to the end of the file. Loops will be in the middle, reading from report.txt and printing <tr><td> content </tr></td> accordingly.
 ```
-<img width="697" height="546" alt="image" src="https://github.com/user-attachments/assets/ab68e921-b003-4123-a22d-1999977cbe21" />
+<img width="692" height="546" alt="image" src="https://github.com/user-attachments/assets/49e2034e-78e5-4d5f-bcdb-fcdf15418bca" />
 
 <img width="692" height="87" alt="image" src="https://github.com/user-attachments/assets/d328f5d0-9567-4ab4-9c19-4be9f4cb9ff5" />
 
