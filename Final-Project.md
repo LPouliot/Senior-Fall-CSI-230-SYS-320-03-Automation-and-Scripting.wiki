@@ -25,6 +25,10 @@ The script should save the output to a file called report.txt
 
 Here is the access.log file you can work on: https://drive.google.com/file/d/1Ib6XMUQpsMAvyWwNOBMLIChTM29hcy0t/view?usp=sharing
 
+<img width="925" height="409" alt="image" src="https://github.com/user-attachments/assets/2d62cf7e-6f77-4068-b2dc-c0889c211d88" />
+
+<img width="929" height="360" alt="image" src="https://github.com/user-attachments/assets/04a41a5a-0943-467e-ac9c-a409a8623aae" />
+
 
 ## `Challenge-3:` Write a Linux Bash Script takes the report.txt from the previous challenge and turns it to a HTML report. The report should then be moved to /var/www/html directory. 
 
