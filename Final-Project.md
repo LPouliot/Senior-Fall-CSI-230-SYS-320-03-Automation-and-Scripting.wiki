@@ -42,6 +42,9 @@ You can achieve this by printing <html>, <body>, <table> tags to the beginning o
 ```
 <img width="692" height="546" alt="image" src="https://github.com/user-attachments/assets/49e2034e-78e5-4d5f-bcdb-fcdf15418bca" />
 
+<img width="881" height="81" alt="image" src="https://github.com/user-attachments/assets/c3464276-f719-4031-9ca6-f48ea30af898" />
+
+
 <img width="692" height="87" alt="image" src="https://github.com/user-attachments/assets/d328f5d0-9567-4ab4-9c19-4be9f4cb9ff5" />
 
 <img width="475" height="347" alt="image" src="https://github.com/user-attachments/assets/c0486b6a-8d85-4b5d-84f1-cb1260c06b5a" />
